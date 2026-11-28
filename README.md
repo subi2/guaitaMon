@@ -27,7 +27,7 @@
 
 Al catàleg, les eines amb **repositori públic a GitHub** surten al capdamunt, amb la insígnia *Disponible*, un botó **Codi** (el repositori) i, si el repositori té `index.html`, un botó **Obre** (la pàgina publicada a `subi2.github.io/<repo>/`). La resta d'eines surten a *Properament*, sense enllaços.
 
-Ara mateix, disponibles (cada eina té el seu repositori a `subi2/<nom>` amb un `index.html` publicat): guaitaPDF, guaitaFitxers, guaitaLlenc, guaitaCaptura, guaitaQuery, guaitaFedera, guaitaIFCparser, guaitaSKP, guaitaBIMup, guaitaPreus, guaitaCO2, guaitaGBxml, guaitaCDE, guaitaLaTeX, guaitaHTMLeditor, guaitaMDeditor, guaitaCorpus, guaitaHoraris i guaitaCalc. Tres d'elles (guaitaQuery, guaitaFedera i guaitaHTMLeditor) carreguen recursos externs o encara no tenen repositori confirmat; ho indiquen amb una nota a la targeta.
+Ara mateix, disponibles (cada eina té el seu repositori a `subi2/<nom>` amb un `index.html` publicat): guaitaPDF, guaitaFitxers, guaitaRVThistorial, guaitaRVTconveRTE, guaitaRVTkeyboardShortcuts, guaitaLlenc, guaitaCaptura, guaitaQuery, guaitaFedera, guaitaIFCparser, guaitaSKP, guaitaBIMup, guaitaPreus, guaitaCO2, guaitaGBxml, guaitaCDE, guaitaLaTeX, guaitaHTMLeditor, guaitaMDeditor, guaitaCorpus, guaitaHoraris i guaitaCalc. Tres d'elles (guaitaQuery, guaitaFedera i guaitaHTMLeditor) carreguen recursos externs o encara no tenen repositori confirmat; ho indiquen amb una nota a la targeta.
 
 Per fer disponible una eina, cal afegir-hi `repo` (i `url`, si té pàgina publicada) a la llista `EINES` del `<script>` d'`index.html`, i copiar el resultat a `guaitaMon.html`.
 
@@ -64,7 +64,7 @@ guaitaapps@gmail.com · © 2026 SBS BiM Consulting, Jordi Subirós
 
 In the catalogue, tools with a **public GitHub repository** are listed first, with an *Available* badge, a **Code** button (the repository) and, if the repository has an `index.html`, an **Open** button (the page published at `subi2.github.io/<repo>/`). The remaining tools are listed under *Coming soon*, without links.
 
-Currently available (each tool has its own repository `subi2/<name>` with a published `index.html`): guaitaPDF, guaitaFitxers, guaitaLlenc, guaitaCaptura, guaitaQuery, guaitaFedera, guaitaIFCparser, guaitaSKP, guaitaBIMup, guaitaPreus, guaitaCO2, guaitaGBxml, guaitaCDE, guaitaLaTeX, guaitaHTMLeditor, guaitaMDeditor, guaitaCorpus, guaitaHoraris and guaitaCalc. Three of them (guaitaQuery, guaitaFedera and guaitaHTMLeditor) load external resources or have no confirmed repository yet, and say so with a note on the card.
+Currently available (each tool has its own repository `subi2/<name>` with a published `index.html`): guaitaPDF, guaitaFitxers, guaitaRVThistorial, guaitaRVTconveRTE, guaitaRVTkeyboardShortcuts, guaitaLlenc, guaitaCaptura, guaitaQuery, guaitaFedera, guaitaIFCparser, guaitaSKP, guaitaBIMup, guaitaPreus, guaitaCO2, guaitaGBxml, guaitaCDE, guaitaLaTeX, guaitaHTMLeditor, guaitaMDeditor, guaitaCorpus, guaitaHoraris and guaitaCalc. Three of them (guaitaQuery, guaitaFedera and guaitaHTMLeditor) load external resources or have no confirmed repository yet, and say so with a note on the card.
 
 To make a tool available, add `repo` (and `url`, if it has a published page) to the `EINES` list in the `<script>` of `index.html`, then copy the result to `guaitaMon.html`.
 
