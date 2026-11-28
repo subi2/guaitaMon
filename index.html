@@ -359,10 +359,10 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
   var ICONES = {guaitaPDF: "pdf", guaitaApps: "apps", guaitaIFCparser: "ifc", guaitaSKP: "skp", guaitaPreus: "preus",
     guaitaLaTeX: "latex", guaitaFitxers: "fitxers", guaita19650: "19650", guaitaNoms: "noms", guaitaBCF: "bcf",
     guaitaPDFaMarkdown: "pdfmd", "guaita.md": "md", guaitaHTMLeditor: "html"};
-  var ORDRE = ["guaitaPDF", "guaitaFitxers", "guaitaRVThistorial", "guaitaRVTconveRTE", "guaitaRVTkeyboardShortcuts", "guaitaLlenc", "guaitaCaptura", "guaitaQuery", "guaitaFedera", "guaitaIFCparser", "guaitaSKP", "guaitaBIMup", "guaitaPreus", "guaitaCO2", "guaitaGBxml", "guaitaCDE", "guaitaLaTeX", "guaitaHTMLeditor", "guaitaMDeditor", "guaitaCorpus", "guaitaHoraris", "guaitaCalc"];
+  var ORDRE = ["guaitaPDF", "guaitaFitxers", "guaitaLlenc", "guaitaCaptura", "guaitaQuery", "guaitaFedera", "guaitaIFCparser", "guaitaSKP", "guaitaBIMup", "guaitaPreus", "guaitaCO2", "guaitaGBxml", "guaitaCDE", "guaitaLaTeX", "guaitaHTMLeditor", "guaitaMDeditor", "guaitaCorpus", "guaitaHoraris", "guaitaCalc"];
   var APPS = PAGES + "guaitaApps/apps/";
 
-  var CATS = ["visors", "gestio", "docs", "model", "sost", "utils"];
+  var CATS = ["visors", "gestio", "docs", "sost", "utils"];
 
   /* repo: repositori públic a GitHub (l'eina surt com a «Disponible»). url: pàgina publicada amb GitHub Pages,
      només si el repositori té index.html. Sense repo, l'eina surt com a «Properament» i sense enllaços. */
@@ -373,15 +373,6 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
     { n: "guaitaFitxers", cat: "gestio", fmt: "", repo: "guaitaFitxers", url: PAGES + "guaitaFitxers/",
       ca: "Gestor de fitxers i carpetes al navegador, amb copiar, retallar, enganxar, canviar el nom i eliminar.",
       en: "File and folder manager in the browser, with copy, cut, paste, rename and delete." },
-    { n: "guaitaRVThistorial", cat: "model", fmt: "RVT", repo: "guaitaRVThistorial", url: PAGES + "guaitaRVThistorial/",
-      ca: "Historial d'edicions d'un fitxer Revit (.rvt), per verificar-ne la traçabilitat.",
-      en: "Edit history of a Revit (.rvt) file, to verify its traceability." },
-    { n: "guaitaRVTconveRTE", cat: "model", fmt: "RVT", repo: "guaitaRVTconveRTE", url: PAGES + "guaitaRVTconveRTE/",
-      ca: "Conversor de fitxers de Revit (RVT).",
-      en: "Revit (RVT) file converter." },
-    { n: "guaitaRVTkeyboardShortcuts", cat: "model", fmt: "RVT", repo: "guaitaRVTkeyboardShortcuts", url: PAGES + "guaitaRVTkeyboardShortcuts/",
-      ca: "Gestor visual de dreceres de teclat de Revit.",
-      en: "Visual manager for Revit keyboard shortcuts." },
     { n: "guaitaLlenc", cat: "docs", fmt: "", repo: "guaitaLlenc", url: PAGES + "guaitaLlenc/",
       ca: "Editor visual tipus Canva per a composicions i làmines.",
       en: "Canva-style visual editor for compositions and sheets." },
