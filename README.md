@@ -9,6 +9,8 @@
 
 <p align="center"><b>🇨🇦 <a href="#català">Català</a></b> · <b>🇬🇧 <a href="#english">English</a></b></p>
 
+<p align="center"><b>▶ <a href="https://subi2.github.io/guaitaMon/">Obre la pàgina / Open the page: subi2.github.io/guaitaMon</a></b></p>
+
 ---
 
 ## Català
@@ -32,7 +34,7 @@ Per fer disponible una eina, cal afegir-hi `repo` (i `url`, si té pàgina publi
 
 ### Com s'usa
 
-1. Obre `index.html` en un navegador modern. No cal instal·lació ni connexió.
+1. Obre la pàgina publicada a [subi2.github.io/guaitaMon](https://subi2.github.io/guaitaMon/), o `index.html` en local en un navegador modern. No cal instal·lació.
 2. Per publicar-la, activa GitHub Pages sobre la branca `main` (carpeta arrel).
 
 ### Estadístiques de visites
@@ -72,7 +74,7 @@ To make a tool available, add `repo` (and `url`, if it has a published page) to 
 
 ### How to use
 
-1. Open `index.html` in a modern browser. No installation or connection needed.
+1. Open the published page at [subi2.github.io/guaitaMon](https://subi2.github.io/guaitaMon/), or `index.html` locally in a modern browser. No installation needed.
 2. To publish it, enable GitHub Pages on the `main` branch (root folder).
 
 ### Visit statistics
