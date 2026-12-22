@@ -2,9 +2,9 @@
 # guaitaMón
 
 <p align="center">
-<img src="https://img.shields.io/badge/versi%C3%B3-1.8-C6FF00?style=for-the-badge&labelColor=0b0d07" alt="v1.8">
+<img src="https://img.shields.io/badge/versi%C3%B3-1.9-C6FF00?style=for-the-badge&labelColor=0b0d07" alt="v1.9">
 <img src="https://img.shields.io/badge/llic%C3%A8ncia-AGPL--3.0--only-FF2ECC?style=for-the-badge&labelColor=0b0d07" alt="AGPL-3.0-only">
-<img src="https://img.shields.io/badge/offline-0%20CDN-00E5FF?style=for-the-badge&labelColor=0b0d07" alt="offline">
+<img src="https://img.shields.io/badge/offline-sense%20CDN*-00E5FF?style=for-the-badge&labelColor=0b0d07" alt="offline">
 </p>
 
 <p align="center"><b>🇨🇦 <a href="#català">Català</a></b> · <b>🇬🇧 <a href="#english">English</a></b></p>
@@ -20,7 +20,6 @@
 | Fitxer | Contingut |
 |---|---|
 | `index.html` | La pàgina de presentació (landing). És la que serveix GitHub Pages. |
-| `guaitaMon.html` | Còpia idèntica d'`index.html`, per descarregar-la i obrir-la en local. |
 | `LICENSE` | GNU Affero General Public License v3.0. |
 
 ### Catàleg d'eines
@@ -29,12 +28,16 @@ Al catàleg, les eines amb **repositori públic a GitHub** surten al capdamunt, 
 
 Ara mateix, disponibles (cada eina té el seu repositori a `subi2/<nom>` amb un `index.html` publicat): guaitaPDF, guaitaFitxers, guaitaRVThistorial, guaitaRVTconveRTE, guaitaRVTkeyboardShortcuts, guaitaLlenc, guaitaCaptura, guaitaQuery, guaitaFedera, guaitaIFCparser, guaitaSKP, guaitaBIMup, guaitaPreus, guaitaCO2, guaitaGBxml, guaitaCDE, guaitaLaTeX, guaitaHTMLeditor, guaitaMDeditor, guaitaCorpus, guaitaHoraris i guaitaCalc. Tres d'elles (guaitaQuery, guaitaFedera i guaitaHTMLeditor) carreguen recursos externs o encara no tenen repositori confirmat; ho indiquen amb una nota a la targeta.
 
-Per fer disponible una eina, cal afegir-hi `repo` (i `url`, si té pàgina publicada) a la llista `EINES` del `<script>` d'`index.html`, i copiar el resultat a `guaitaMon.html`.
+Per fer disponible una eina, cal afegir-hi `repo` (i `url`, si té pàgina publicada) a la llista `EINES` del `<script>` d'`index.html`.
 
 ### Com s'usa
 
-1. Obre `index.html` (o `guaitaMon.html`) en un navegador modern. No cal instal·lació ni connexió.
+1. Obre `index.html` en un navegador modern. No cal instal·lació ni connexió.
 2. Per publicar-la, activa GitHub Pages sobre la branca `main` (carpeta arrel).
+
+### Estadístiques de visites
+
+La pàgina pública (`subi2.github.io`) carrega l'script de [GoatCounter](https://www.goatcounter.com) (`gc.zgo.at`) per comptar visites i clics a **Obre** i **Codi** (esdeveniments `obre/<eina>` i `codi/<eina>`). No usa galetes ni desa res al dispositiu. És l'única crida externa de la pàgina (l'asterisc de la insígnia *sense CDN*): en una còpia local, o en un altre domini, l'script no es carrega i no s'envia res. Només es mesuren visites, mai el contingut dels fitxers. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.
 
 ### Llicència
 
@@ -57,7 +60,6 @@ guaitaapps@gmail.com · © 2026 SBS BiM Consulting, Jordi Subirós
 | File | Content |
 |---|---|
 | `index.html` | The presentation page (landing). This is what GitHub Pages serves. |
-| `guaitaMon.html` | Identical copy of `index.html`, to download and open locally. |
 | `LICENSE` | GNU Affero General Public License v3.0. |
 
 ### Tool catalogue
@@ -66,12 +68,16 @@ In the catalogue, tools with a **public GitHub repository** are listed first, wi
 
 Currently available (each tool has its own repository `subi2/<name>` with a published `index.html`): guaitaPDF, guaitaFitxers, guaitaRVThistorial, guaitaRVTconveRTE, guaitaRVTkeyboardShortcuts, guaitaLlenc, guaitaCaptura, guaitaQuery, guaitaFedera, guaitaIFCparser, guaitaSKP, guaitaBIMup, guaitaPreus, guaitaCO2, guaitaGBxml, guaitaCDE, guaitaLaTeX, guaitaHTMLeditor, guaitaMDeditor, guaitaCorpus, guaitaHoraris and guaitaCalc. Three of them (guaitaQuery, guaitaFedera and guaitaHTMLeditor) load external resources or have no confirmed repository yet, and say so with a note on the card.
 
-To make a tool available, add `repo` (and `url`, if it has a published page) to the `EINES` list in the `<script>` of `index.html`, then copy the result to `guaitaMon.html`.
+To make a tool available, add `repo` (and `url`, if it has a published page) to the `EINES` list in the `<script>` of `index.html`.
 
 ### How to use
 
-1. Open `index.html` (or `guaitaMon.html`) in a modern browser. No installation or connection needed.
+1. Open `index.html` in a modern browser. No installation or connection needed.
 2. To publish it, enable GitHub Pages on the `main` branch (root folder).
+
+### Visit statistics
+
+The public page (`subi2.github.io`) loads the [GoatCounter](https://www.goatcounter.com) script (`gc.zgo.at`) to count visits and clicks on **Open** and **Code** (events `obre/<tool>` and `codi/<tool>`). It uses no cookies and stores nothing on the device. It is the page's only external request (the asterisk on the *sense CDN* badge): in a local copy, or on another domain, the script is not loaded and nothing is sent. Only visits are measured, never the content of files. Controller: SBS BIM Consulting · guaitaapps@gmail.com.
 
 ### License
 

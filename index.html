@@ -177,6 +177,7 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
 .foot .fb{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;font:400 .78rem/1.4 var(--mono);color:var(--mut);letter-spacing:.04em}
 .foot .fb b{font-weight:600;color:var(--fg);letter-spacing:.14em}
 .foot .legal{font-size:.82rem;color:var(--dim);max-width:78ch}
+.foot .priv{font-size:.8rem;color:var(--dim);max-width:78ch}
 .foot .lic{font:400 .74rem/1.5 var(--mono);color:var(--dim)}
 .foot .src{display:flex;flex-wrap:wrap;gap:.3rem 1.25rem;font:400 .78rem/1.5 var(--mono);color:var(--mut)}
 
@@ -341,8 +342,9 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
 
 <footer class="foot">
   <div class="wrap">
-    <div class="fb"><span class="cells"><span></span><span></span><span></span><span></span></span><b>GUAITA</b><span>SBS BIM Consulting 2026</span><span>© 2026 SBS BiM Consulting, Jordi Subirós</span><span>guaitaMón v1.8</span></div>
+    <div class="fb"><span class="cells"><span></span><span></span><span></span><span></span></span><b>GUAITA</b><span>SBS BIM Consulting 2026</span><span>© 2026 SBS BiM Consulting, Jordi Subirós</span><span>guaitaMón v1.9</span></div>
     <p class="legal" id="legal">Guaita Apps es distribueix «tal com és», sense cap garantia. Les eines estan pensades desde la recerca i com a suport tècnic i educatiu; la verificació dels resultats i la responsabilitat derivada del seu ús recauen únicament sobre l'usuari final.</p>
+    <p class="priv" data-i18n="priv">Estadístiques de visites: aquesta pàgina, quan es consulta a subi2.github.io, utilitza GoatCounter (servidors a la UE) per comptar visites i clics a «Obre» i «Codi». No usa galetes, no desa res al teu dispositiu ni guarda la teva adreça IP. Només es mesuren visites, mai el contingut dels fitxers, que es processen al teu navegador. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.</p>
     <p class="src"><span data-i18n="src_label">Codi font i llicència</span><a href="https://github.com/subi2/guaitaMon" target="_blank" rel="noopener noreferrer">github.com/subi2/guaitaMon</a><a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a></p>
     <p class="lic">SPDX-License-Identifier: AGPL-3.0-only</p>
   </div>
@@ -355,6 +357,20 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
   /* Dades d'autoria: els camps buits no es mostren. */
   var AUTOR = { nom: "Jordi Subirós", github: "subi2", linkedin: "", orcid: "", correu: "guaitaapps@gmail.com" };
   var PAGES = "https://subi2.github.io/", REPOS = "https://github.com/subi2/";
+  /* Estadístiques de visites (GoatCounter, sense cookies). Només es carrega a la pàgina pública; una còpia local no envia res. */
+  var GC_CODI = "guaitaapps";
+  if (GC_CODI && location.hostname === "subi2.github.io") {
+    var gs = document.createElement("script");
+    gs.async = true; gs.src = "https://gc.zgo.at/count.js";
+    gs.setAttribute("data-goatcounter", "https://" + GC_CODI + ".goatcounter.com/count");
+    document.head.appendChild(gs);
+  }
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest ? ev.target.closest("a[data-gc]") : null;
+    if (a && window.goatcounter && window.goatcounter.count) {
+      window.goatcounter.count({ path: a.getAttribute("data-gc"), title: a.getAttribute("data-gc"), event: true });
+    }
+  });
   /* Ordre de les eines disponibles al capdamunt del catàleg. */
   var ICONES = {guaitaPDF: "pdf", guaitaApps: "apps", guaitaIFCparser: "ifc", guaitaSKP: "skp", guaitaPreus: "preus",
     guaitaLaTeX: "latex", guaitaFitxers: "fitxers", guaita19650: "19650", guaitaNoms: "noms", guaitaBCF: "bcf",
@@ -446,6 +462,7 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       enc_f1: "Guaita Apps neix per aportar eines obertes al món AEC.",
       enc_f2: "Contacteu per a visors, convertidors, gestió documental ISO 19650 i automatització de processos de projecte i BIM a mida.",
       escriu: "Escriu", src_label: "Codi font i llicència",
+      priv: "Estadístiques de visites: aquesta pàgina, quan es consulta a subi2.github.io, utilitza GoatCounter (servidors a la UE) per comptar visites i clics a «Obre» i «Codi». No usa galetes, no desa res al teu dispositiu ni guarda la teva adreça IP. Només es mesuren visites, mai el contingut dels fitxers, que es processen al teu navegador. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.",
       def: "f. · lloc elevat des d'on es vigila el territori",
       man_label: "Declaració d'intencions",
       man_title: "Mirar el projecte de prop, amb eines pròpies.",
@@ -494,6 +511,7 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       enc_f1: "Guaita Apps exists to contribute open tools to the AEC world.",
       enc_f2: "Get in touch for custom viewers, converters, ISO 19650 document management, and project-process and BIM automation.",
       escriu: "Write", src_label: "Source code and licence",
+      priv: "Visit statistics: when viewed at subi2.github.io, this page uses GoatCounter (EU servers) to count visits and clicks on “Open” and “Code”. It uses no cookies, stores nothing on your device and does not keep your IP address. Only visits are measured, never the content of files, which are processed in your browser. Controller: SBS BIM Consulting · guaitaapps@gmail.com.",
       def: "n. · a high place from which the land is watched",
       man_label: "Statement of intent",
       man_title: "Look at the project up close, with tools of your own.",
@@ -636,10 +654,10 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       var acts = el("div", "acts");
       if (e.url) {
         var o = el("a", "main", d.obre + " \u2192");
-        o.href = e.url; o.target = "_blank"; o.rel = "noopener noreferrer"; acts.appendChild(o);
+        o.href = e.url; o.setAttribute("data-gc", "obre/" + e.repo); o.target = "_blank"; o.rel = "noopener noreferrer"; acts.appendChild(o);
       }
       var c = el("a", "", d.codi + " \u2197");
-      c.href = REPOS + e.repo; c.target = "_blank"; c.rel = "noopener noreferrer"; acts.appendChild(c);
+      c.href = REPOS + e.repo; c.setAttribute("data-gc", "codi/" + e.repo); c.target = "_blank"; c.rel = "noopener noreferrer"; acts.appendChild(c);
       card.appendChild(acts);
     }
     return card;
