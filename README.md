@@ -2,7 +2,7 @@
 # guaitaMón
 
 <p align="center">
-<img src="https://img.shields.io/badge/versi%C3%B3-1.10-C6FF00?style=for-the-badge&labelColor=0b0d07" alt="v1.10">
+<img src="https://img.shields.io/badge/versi%C3%B3-1.13-C6FF00?style=for-the-badge&labelColor=0b0d07" alt="v1.13">
 <img src="https://img.shields.io/badge/llic%C3%A8ncia-AGPL--3.0--only-FF2ECC?style=for-the-badge&labelColor=0b0d07" alt="AGPL-3.0-only">
 <img src="https://img.shields.io/badge/offline-sense%20CDN*-00E5FF?style=for-the-badge&labelColor=0b0d07" alt="offline">
 </p>
@@ -39,7 +39,7 @@ Per fer disponible una eina, cal afegir-hi `repo` (i `url`, si té pàgina publi
 
 ### Estadístiques de visites
 
-La pàgina pública (`subi2.github.io`) carrega l'script de [GoatCounter](https://www.goatcounter.com) (`gc.zgo.at`) per comptar visites i clics a **Obre** i **Codi** (esdeveniments `obre/<eina>` i `codi/<eina>`). No usa galetes ni desa res al dispositiu. És l'única crida externa de la pàgina (l'asterisc de la insígnia *sense CDN*): en una còpia local, o en un altre domini, l'script no es carrega i no s'envia res. Només es mesuren visites, mai el contingut dels fitxers. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.
+La pàgina pública (`subi2.github.io`) carrega l'script de [GoatCounter](https://www.goatcounter.com) (`gc.zgo.at`) per comptar visites i clics a **Obre** i **Codi** (esdeveniments `obre/<eina>` i `codi/<eina>`). El comptador no usa galetes; la pàgina només desa l'idioma triat (`localStorage`). És l'única crida externa de la pàgina (l'asterisc de la insígnia *sense CDN*): en una còpia local, o en un altre domini, l'script no es carrega i no s'envia res. Només es mesuren visites, mai el contingut dels fitxers. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.
 
 ### Llicència
 
@@ -79,7 +79,7 @@ To make a tool available, add `repo` (and `url`, if it has a published page) to 
 
 ### Visit statistics
 
-The public page (`subi2.github.io`) loads the [GoatCounter](https://www.goatcounter.com) script (`gc.zgo.at`) to count visits and clicks on **Open** and **Code** (events `obre/<tool>` and `codi/<tool>`). It uses no cookies and stores nothing on the device. It is the page's only external request (the asterisk on the *sense CDN* badge): in a local copy, or on another domain, the script is not loaded and nothing is sent. Only visits are measured, never the content of files. Controller: SBS BIM Consulting · guaitaapps@gmail.com.
+The public page (`subi2.github.io`) loads the [GoatCounter](https://www.goatcounter.com) script (`gc.zgo.at`) to count visits and clicks on **Open** and **Code** (events `obre/<tool>` and `codi/<tool>`). The counter uses no cookies; the page only stores the chosen language (`localStorage`). It is the page's only external request (the asterisk on the *sense CDN* badge): in a local copy, or on another domain, the script is not loaded and nothing is sent. Only visits are measured, never the content of files. Controller: SBS BIM Consulting · guaitaapps@gmail.com.
 
 ### License
 
