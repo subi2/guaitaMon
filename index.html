@@ -10,7 +10,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="generator" content="guaitaMón 1.13N">
+<meta name="generator" content="guaitaMón 1.14N">
 <meta name="description" content="Guaita Apps: suite d'eines lliures i autònomes per a arquitectura, BIM i documentació. Un fitxer per eina, al navegador i sense connexió.">
 <link rel="canonical" href="https://subi2.github.io/guaitaMon/">
 <meta property="og:type" content="website">
@@ -152,7 +152,11 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
 .tool .ttl{display:flex;align-items:center;gap:.7rem;min-width:0}
 .tool .ico{flex:none;width:44px;height:44px;display:block}
 .badge{flex:none;font:500 .66rem/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:.3rem .45rem;border:1px solid var(--line2);color:var(--dim)}
-.badge.ok{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.badge.e-release{background:var(--acc);border-color:var(--acc);color:var(--acc-ink)}
+.badge.e-rc{border-color:var(--acc);color:var(--acc)}
+.badge.e-beta{border-color:var(--c3);color:var(--c3)}
+.badge.e-alpha{border-color:var(--c4);color:var(--c4)}
+.badge.e-prealpha{border-color:var(--c2);color:var(--c2)}
 .tool.soon h3{color:var(--mut)}
 .tool.soon p{color:var(--dim)}
 .tool .meta .net{color:var(--c4)}
@@ -206,6 +210,7 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
 .enc-gh{font:400 .85rem/1.4 var(--mono)}
 
 /* peu */
+.sup-act{margin:1.4rem 0}
 .foot{border-top:1px solid var(--line);background:var(--bg2)}
 .foot .wrap{padding-block:2rem 2.5rem;display:grid;gap:1rem}
 .foot .fb{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;font:400 .78rem/1.4 var(--mono);color:var(--mut);letter-spacing:.04em}
@@ -234,6 +239,7 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       <a href="#eines" data-i18n="nav_eines">Eines</a>
       <a href="#ambits" data-i18n="nav_ambits">Àmbits</a>
       <a href="#autoria" data-i18n="nav_autoria">Autoria</a>
+      <a href="#suport" data-i18n="nav_suport">Suport</a>
       <a href="#encarrecs" data-i18n="nav_contacte">Contacte</a>
     </nav>
     <div class="lang" role="group" aria-label="Idioma">
@@ -377,11 +383,25 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
 </section>
 </main>
 
+<section class="band" id="suport">
+  <div class="wrap">
+    <header>
+      <span class="eyebrow" data-i18n="sup_label">Suport</span>
+      <h2 data-i18n="sup_title">Ajuda a mantenir les eines</h2>
+    </header>
+    <div class="body">
+      <p data-i18n="sup_1">Les eines són lliures i es poden fer servir sense pagar. Si et són útils a la feina o a l'aula, pots patrocinar l'eina que més t'interessi i ajudar que continuï avançant.</p>
+      <p class="sup-act"><a class="btn main" href="mailto:guaitaapps@gmail.com?subject=Patrocini%20Guaita%20Apps%20%2F%20Sponsorship" data-gc="patrocini/correu" data-i18n="sup_btn">Vull patrocinar una eina</a></p>
+      <p class="note">guaitaapps@gmail.com</p>
+    </div>
+  </div>
+</section>
+
 <footer class="foot">
   <div class="wrap">
-    <div class="fb"><span class="cells"><span></span><span></span><span></span><span></span></span><b>GUAITA</b><span>SBS BIM Consulting 2026</span><span>© 2026 SBS BiM Consulting, Jordi Subirós</span><span>guaitaMón v1.13N</span></div>
+    <div class="fb"><span class="cells"><span></span><span></span><span></span><span></span></span><b>GUAITA</b><span>SBS BIM Consulting 2026</span><span>© 2026 SBS BiM Consulting, Jordi Subirós</span><span>guaitaMón v1.14N</span></div>
     <p class="legal" id="legal">Guaita Apps es distribueix «tal com és», sense cap garantia. Les eines estan pensades desde la recerca i com a suport tècnic i educatiu; la verificació dels resultats i la responsabilitat derivada del seu ús recauen únicament sobre l'usuari final.</p>
-    <p class="priv"><span data-i18n="priv">Estadístiques de visites: aquesta pàgina, quan es consulta a subi2.github.io, utilitza GoatCounter (servidors a la UE) per comptar visites i clics a «Obre» i «Codi». El comptador no usa galetes ni guarda la teva adreça IP; la pàgina només desa al teu navegador (localStorage) l'idioma que triïs. Només es mesuren visites, mai el contingut dels fitxers, que es processen al teu navegador. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.</span> <span data-i18n="priv_p">Les estadístiques són agregades i públiques:</span> <a href="https://guaitaapps.goatcounter.com/" target="_blank" rel="noopener noreferrer" data-i18n="priv_l">estadístiques de visites</a>.</p>
+    <p class="priv"><span data-i18n="priv">Estadístiques de visites: aquesta pàgina, quan es consulta a subi2.github.io, utilitza GoatCounter (servidors a la UE) per comptar visites i clics als botons de les eines i de suport. El comptador no usa galetes ni guarda la teva adreça IP; la pàgina només desa al teu navegador (localStorage) l'idioma que triïs. Només es mesuren visites, mai el contingut dels fitxers, que es processen al teu navegador. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.</span> <span data-i18n="priv_p">Les estadístiques són agregades i públiques:</span> <a href="https://guaitaapps.goatcounter.com/" target="_blank" rel="noopener noreferrer" data-i18n="priv_l">estadístiques de visites</a>.</p>
     <p class="src"><span data-i18n="src_label">Codi font i llicència</span><a href="https://github.com/subi2/guaitaMon" target="_blank" rel="noopener noreferrer">github.com/subi2/guaitaMon</a><a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a><a href="https://guaitaapps.goatcounter.com/" target="_blank" rel="noopener noreferrer" data-i18n="priv_l">estadístiques de visites</a></p>
     <p class="lic">SPDX-License-Identifier: AGPL-3.0-only</p>
   </div>
@@ -417,124 +437,125 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
 
   var CATS = ["visors", "gestio", "docs", "model", "sost", "utils"];
 
-  /* repo: repositori públic a GitHub (l'eina surt com a «Disponible»). url: pàgina publicada amb GitHub Pages,
+  /* estat: prealpha | alpha | beta | rc | release | prep (en preparació, sense «Obre»). buit: repositori encara sense codi.
+     repo: repositori públic a GitHub (l'eina surt al grup «Disponibles»). url: pàgina publicada amb GitHub Pages,
      només si el repositori té index.html. Sense repo, l'eina surt com a «Properament» i sense enllaços. */
   var EINES = [
-    { n: "guaitaPDF", cat: "docs", fmt: "PDF · DXF", repo: "guaitaPDF", url: PAGES + "guaitaPDF/",
+    { n: "guaitaPDF", estat: "release", cat: "docs", fmt: "PDF · DXF", repo: "guaitaPDF", url: PAGES + "guaitaPDF/",
       ca: "Editor de PDF multidocument amb anotacions, edició del contingut, marcadors, composició per nodes i exportació a DXF. Instal·lable com a PWA.",
       en: "Multi-document PDF editor with annotations, content editing, bookmarks, node-based composition and DXF export. Installable as a PWA." },
-    { n: "guaitaFitxers", cat: "gestio", fmt: "", repo: "guaitaFitxers", url: PAGES + "guaitaFitxers/",
+    { n: "guaitaFitxers", estat: "beta", cat: "gestio", fmt: "", repo: "guaitaFitxers", url: PAGES + "guaitaFitxers/",
       ca: "Gestor de fitxers i carpetes al navegador, amb copiar, retallar, enganxar, canviar el nom i eliminar.",
       en: "File and folder manager in the browser, with copy, cut, paste, rename and delete." },
-    { n: "guaitaRVThistorial", cat: "model", fmt: "RVT", repo: "guaitaRVThistorial", url: PAGES + "guaitaRVThistorial/",
+    { n: "guaitaRVThistorial", estat: "release", cat: "model", fmt: "RVT", repo: "guaitaRVThistorial", url: PAGES + "guaitaRVThistorial/",
       ca: "Historial de desats d'un fitxer .rvt, per verificar-ne la traçabilitat.",
       en: "Save history of an .rvt file, to verify its traceability." },
-    { n: "guaitaRVTconveRTE", cat: "model", fmt: "RVT", repo: "guaitaRVTconveRTE", url: PAGES + "guaitaRVTconveRTE/",
+    { n: "guaitaRVTconveRTE", estat: "release", cat: "model", fmt: "RVT", repo: "guaitaRVTconveRTE", url: PAGES + "guaitaRVTconveRTE/",
       ca: "Conversor de fitxers RVT.",
       en: "RVT file converter." },
-    { n: "guaitaRVTkeyboardShortcuts", cat: "model", fmt: "RVT", repo: "guaitaRVTkeyboardShortcuts", url: PAGES + "guaitaRVTkeyboardShortcuts/",
+    { n: "guaitaRVTkeyboardShortcuts", estat: "beta", cat: "model", fmt: "RVT", repo: "guaitaRVTkeyboardShortcuts", url: PAGES + "guaitaRVTkeyboardShortcuts/",
       ca: "Gestor visual de dreceres de teclat per a RVT.",
       en: "Visual manager for RVT keyboard shortcuts." },
-    { n: "guaitaLlenc", cat: "docs", fmt: "", repo: "guaitaLlenc", url: PAGES + "guaitaLlenc/",
+    { n: "guaitaLlenc", estat: "prealpha", cat: "docs", fmt: "", repo: "guaitaLlenc", url: PAGES + "guaitaLlenc/",
       ca: "Editor visual tipus Canva per a composicions i làmines.",
       en: "Canva-style visual editor for compositions and sheets." },
-    { n: "guaitaCaptura", cat: "utils", fmt: "", repo: "guaitaCaptura", url: PAGES + "guaitaCaptura/",
+    { n: "guaitaCaptura", estat: "prealpha", cat: "utils", fmt: "", repo: "guaitaCaptura", url: PAGES + "guaitaCaptura/",
       ca: "Gestor de captures i de portapapeles.",
       en: "Screenshot and clipboard manager." },
-    { n: "guaitaQuery", cat: "visors", fmt: "", repo: "guaitaQuery", url: PAGES + "guaitaQuery/",
-      ca: "Descripció pendent.",
-      en: "Description pending." },
-    { n: "guaitaFedera", cat: "visors", fmt: "IFC · DXF · PDF", repo: "guaitaFedera", url: PAGES + "guaitaFedera/",
+    { n: "guaitaQuery", estat: "beta", cat: "visors", fmt: "", repo: "guaitaQuery", url: PAGES + "guaitaQuery/",
+      ca: "Visor i analitzador d'IFC: consultes, mapes de color, mesures, seccions, auditoria i notes en BCF.",
+      en: "IFC viewer and analyser: queries, colour maps, measurements, sections, auditing and BCF notes." },
+    { n: "guaitaFedera", estat: "alpha", cat: "visors", fmt: "IFC · DXF · PDF", repo: "guaitaFedera", url: PAGES + "guaitaFedera/",
       ca: "Visor federat d'IFC, DXF, PDF i núvols de punts, amb alineació, caixes de secció, espai de paper i georeferenciació.",
       en: "Federated viewer for IFC, DXF, PDF and point clouds, with alignment, section boxes, paper space and georeferencing." },
-    { n: "guaitaSKP", cat: "visors", fmt: "SKP", repo: "guaitaSKP", url: PAGES + "guaitaSKP/",
+    { n: "guaitaSKP", estat: "beta", cat: "visors", fmt: "SKP", repo: "guaitaSKP", url: PAGES + "guaitaSKP/",
       ca: "Visor de fitxers SketchUp (.skp).",
       en: "Viewer for SketchUp (.skp) files." },
-    { n: "guaitaBIMup", cat: "model", fmt: "SKP · IFC · DXF", repo: "guaitaBIMup", url: PAGES + "guaitaBIMup/",
+    { n: "guaitaBIMup", estat: "prealpha", cat: "model", fmt: "SKP · IFC · DXF", repo: "guaitaBIMup", url: PAGES + "guaitaBIMup/",
       ca: "Modelador 3D tipus SketchUp amb geometria BIM, JSON propi i exportació a IFC i DXF.",
       en: "SketchUp-style 3D modeller with BIM geometry, its own JSON format and IFC and DXF export." },
-    { n: "guaitaBIMupEspai", cat: "model", fmt: ".gbup.json", repo: "guaitaBIMupEspai", url: PAGES + "guaitaBIMupEspai/",
-      ca: "Modelador BIM conceptual derivat de guaitaBIMup, basat en el B-model (versió alfa).",
-      en: "Conceptual BIM modeller derived from guaitaBIMup, based on the B-model (alpha version)." },
-    { n: "guaitaNuvol", cat: "visors", fmt: "E57", repo: "guaitaNuvol", url: PAGES + "guaitaNuvol/",
+    { n: "guaitaBIMupEspai", estat: "prealpha", cat: "model", fmt: ".gbup.json", repo: "guaitaBIMupEspai", url: PAGES + "guaitaBIMupEspai/",
+      ca: "Modelador BIM conceptual derivat de guaitaBIMup, basat en el B-model.",
+      en: "Conceptual BIM modeller derived from guaitaBIMup, based on the B-model." },
+    { n: "guaitaNuvol", estat: "beta", cat: "visors", fmt: "E57", repo: "guaitaNuvol", url: PAGES + "guaitaNuvol/",
       ca: "Visor de núvols de punts E57: diversos escanejos alhora, llesca horitzontal, mesures entre punts i alineació.",
       en: "E57 point cloud viewer: several scans at once, horizontal slice, point-to-point measures and alignment." },
-    { n: "guaitaIFCparser", cat: "visors", fmt: "IFC", repo: "guaitaIFCparser", url: PAGES + "guaitaIFCparser/",
+    { n: "guaitaIFCparser", estat: "beta", cat: "visors", fmt: "IFC", repo: "guaitaIFCparser", url: PAGES + "guaitaIFCparser/",
       ca: "Comparador de diagnòstic d'IFC amb fins a quatre visors simultanis i càmera sincronitzada.",
       en: "IFC diagnostic comparator with up to four simultaneous viewers and synchronised camera." },
-    { n: "guaitaPreus", cat: "gestio", fmt: "BC3 · FIEBDC-3", repo: "guaitaPreus", url: PAGES + "guaitaPreus/",
+    { n: "guaitaPreus", estat: "beta", cat: "gestio", fmt: "BC3 · FIEBDC-3", repo: "guaitaPreus", url: PAGES + "guaitaPreus/",
       ca: "Visor i editor obert de bases de preus de la construcció, pressupostos i amidaments en format BC3.",
       en: "Open viewer and editor for construction price databases, budgets and measurements in BC3 format." },
-    { n: "guaitaCO2", cat: "sost", fmt: "", repo: "guaitaCO2", url: PAGES + "guaitaCO2/",
+    { n: "guaitaCO2", estat: "alpha", cat: "sost", fmt: "", repo: "guaitaCO2", url: PAGES + "guaitaCO2/",
       ca: "Descripció pendent.",
       en: "Description pending." },
-    { n: "guaitaGBxml", cat: "visors", fmt: "gbXML", repo: "guaitaGBxml", url: PAGES + "guaitaGBxml/",
+    { n: "guaitaGBxml", estat: "alpha", cat: "visors", fmt: "gbXML", repo: "guaitaGBxml", url: PAGES + "guaitaGBxml/",
       ca: "Visor i analitzador de fitxers gbXML.",
       en: "gbXML viewer and analyser." },
-    { n: "guaitaCDE", cat: "gestio", fmt: "ISO 19650", repo: "guaitaCDE", url: PAGES + "guaitaCDE/",
+    { n: "guaitaCDE", estat: "beta", cat: "gestio", fmt: "ISO 19650", repo: "guaitaCDE", url: PAGES + "guaitaCDE/",
       ca: "Gestor documental ISO 19650 per a l'entorn comú de dades.",
       en: "ISO 19650 document manager for the common data environment." },
-    { n: "guaitaLaTeX", cat: "docs", fmt: "LaTeX · BibTeX", repo: "guaitaLaTeX", url: PAGES + "guaitaLaTeX/",
+    { n: "guaitaLaTeX", estat: "release", cat: "docs", fmt: "LaTeX · BibTeX", repo: "guaitaLaTeX", url: PAGES + "guaitaLaTeX/",
       ca: "Editor i visor de LaTeX amb referències BibTeX i enllaç amb guaitaCorpus.",
       en: "LaTeX editor and viewer with BibTeX references and a link to guaitaCorpus." },
-    { n: "guaitaHTMLeditor", cat: "docs", fmt: "HTML", id: "guaitaHTMLeditor", repo: "guaitaApps", url: APPS + "430%20GuaitaHTMLeditor_2.html", ajuda: APPS + "430%20HLP%20GuaitaHTMLeditor-ajuda.html", font: FONT + "430%20GuaitaHTMLeditor_2.html",
+    { n: "guaitaHTMLeditor", estat: "beta", cat: "docs", fmt: "HTML", id: "guaitaHTMLeditor", repo: "guaitaApps", url: APPS + "430%20GuaitaHTMLeditor_2.html", ajuda: APPS + "430%20HLP%20GuaitaHTMLeditor-ajuda.html", font: FONT + "430%20GuaitaHTMLeditor_2.html",
       ca: "Editor d'HTML amb pestanyes, ressaltat de sintaxi i accés a fitxers locals.",
       en: "HTML editor with tabs, syntax highlighting and local file access." },
-    { n: "guaitaMDeditor", cat: "docs", fmt: "MD", repo: "guaitaMDeditor", url: PAGES + "guaitaMDeditor/",
+    { n: "guaitaMDeditor", estat: "release", cat: "docs", fmt: "MD", repo: "guaitaMDeditor", url: PAGES + "guaitaMDeditor/",
       ca: "Editor de text Markdown amb aspecte de processador de textos.",
       en: "Markdown text editor with a word-processor look." },
-    { n: "guaitaCSVedit", cat: "docs", fmt: "CSV · TSV", repo: "guaitaCSVedit", url: PAGES + "guaitaCSVedit/",
+    { n: "guaitaCSVedit", estat: "beta", cat: "docs", fmt: "CSV · TSV", repo: "guaitaCSVedit", url: PAGES + "guaitaCSVedit/",
       ca: "Editor de fitxers CSV, TSV i altres separadors: assigna tipus de columna, ordena, filtra, cerca i substitueix, troba duplicats i transposa.",
       en: "Editor for CSV, TSV and other delimited files: assigns column types, sorts, filters, finds and replaces, finds duplicates and transposes." },
-    { n: "guaitaCorpus", cat: "docs", fmt: "", repo: "guaitaCorpus", url: PAGES + "guaitaCorpus/",
+    { n: "guaitaCorpus", estat: "beta", cat: "docs", fmt: "", repo: "guaitaCorpus", url: PAGES + "guaitaCorpus/",
       ca: "Visor de repositoris de documents en un sol fitxer.",
       en: "Single-file document repository viewer." },
-    { n: "guaitaHoraris", cat: "utils", fmt: "", repo: "guaitaHoraris", url: PAGES + "guaitaHoraris/",
+    { n: "guaitaHoraris", estat: "beta", cat: "utils", fmt: "", repo: "guaitaHoraris", url: PAGES + "guaitaHoraris/",
       ca: "Assignació d'horaris i professorat de les assignatures amb recuit simulat.",
       en: "Course timetable and teacher assignment using simulated annealing." },
-    { n: "guaitaCalc", cat: "sost", fmt: "", repo: "guaitaCalc", url: PAGES + "guaitaCalc/",
+    { n: "guaitaCalc", estat: "beta", cat: "sost", fmt: "", repo: "guaitaCalc", url: PAGES + "guaitaCalc/",
       ca: "Calculadora per a mòbil i escriptori amb fórmules estructurals, urbanístiques i de CO₂.",
       en: "Calculator for phone and desktop with structural, urban-planning and CO₂ formulas." },
-    { n: "guaitaDXF", id: "guaitaDXF", cat: "visors", fmt: "DXF", repo: "guaitaApps", url: APPS + "220%20guaita-dxf.html", ajuda: APPS + "220%20HLP%20guaita-dxf-ajuda.html", font: FONT + "220%20guaita-dxf.html",
+    { n: "guaitaDXF", estat: "beta", id: "guaitaDXF", cat: "visors", fmt: "DXF", repo: "guaitaApps", url: APPS + "220%20guaita-dxf.html", ajuda: APPS + "220%20HLP%20guaita-dxf-ajuda.html", font: FONT + "220%20guaita-dxf.html",
       ca: "Visor de fitxers DXF en 2D i 3D: capes, blocs, mesures, talls de secció i notes.",
       en: "DXF viewer in 2D and 3D: layers, blocks, measurements, section cuts and notes." },
-    { n: "guaitaDWFx", id: "guaitaDWFx", cat: "visors", fmt: "DWFx", repo: "guaitaApps", url: APPS + "210%20guaita-dwfx.html", ajuda: APPS + "210%20HLP%20guaita-dwfx-ajuda.html", font: FONT + "210%20guaita-dwfx.html",
+    { n: "guaitaDWFx", estat: "beta", id: "guaitaDWFx", cat: "visors", fmt: "DWFx", repo: "guaitaApps", url: APPS + "210%20guaita-dwfx.html", ajuda: APPS + "210%20HLP%20guaita-dwfx-ajuda.html", font: FONT + "210%20guaita-dwfx.html",
       ca: "Visor de documents DWFx amb capes, propietats, mesures i notes.",
       en: "DWFx document viewer with layers, properties, measurements and notes." },
-    { n: "guaitaBCF", id: "guaitaBCF", cat: "visors", fmt: "BCF", repo: "guaitaApps", url: APPS + "270%20guaita-bcf.html", ajuda: APPS + "270%20HLP%20guaita-bcf-ajuda.html", font: FONT + "270%20guaita-bcf.html",
+    { n: "guaitaBCF", estat: "beta", id: "guaitaBCF", cat: "visors", fmt: "BCF", repo: "guaitaApps", url: APPS + "270%20guaita-bcf.html", ajuda: APPS + "270%20HLP%20guaita-bcf-ajuda.html", font: FONT + "270%20guaita-bcf.html",
       ca: "Visor de fitxers BCF: incidències de coordinació, comentaris i punts de vista d'un model BIM.",
       en: "BCF file viewer: coordination issues, comments and viewpoints of a BIM model." },
-    { n: "IFC Classes", id: "IFCclasses", cat: "visors", fmt: "IFC · XLSX", repo: "guaitaApps", url: APPS + "240%20Guaita_IFC-Classes.html", ajuda: APPS + "240%20HLP%20Guaita%20IFC-Classes-ajuda.html", font: FONT + "240%20Guaita_IFC-Classes.html",
+    { n: "IFC Classes", estat: "beta", id: "IFCclasses", cat: "visors", fmt: "IFC · XLSX", repo: "guaitaApps", url: APPS + "240%20Guaita_IFC-Classes.html", ajuda: APPS + "240%20HLP%20Guaita%20IFC-Classes-ajuda.html", font: FONT + "240%20Guaita_IFC-Classes.html",
       ca: "Carrega un export del model (Excel o IFC), n'agrupa els elements per categories i permet consultar-los amb filtres i unitats.",
       en: "Loads a model export (Excel or IFC), groups its elements by category and lets you query them with filters and units." },
-    { n: "guaita19650", id: "guaita19650", cat: "gestio", fmt: "ISO 19650", repo: "guaitaApps", url: APPS + "135%20guaita-19650.html", ajuda: APPS + "135%20HLP%20guaita-19650-ajuda.html", font: FONT + "135%20guaita-19650.html",
+    { n: "guaita19650", estat: "beta", id: "guaita19650", cat: "gestio", fmt: "ISO 19650", repo: "guaitaApps", url: APPS + "135%20guaita-19650.html", ajuda: APPS + "135%20HLP%20guaita-19650-ajuda.html", font: FONT + "135%20guaita-19650.html",
       ca: "Gestió d'informació ISO 19650: nomenclatura, MIDP/TIDP, BEP i estructura de carpetes del CDE.",
       en: "ISO 19650 information management: naming, MIDP/TIDP, BEP and CDE folder structure." },
-    { n: "guaitaLlista", id: "guaitaLlista", cat: "gestio", fmt: "MD", repo: "guaitaApps", url: APPS + "140%20guaita-llista.html", ajuda: APPS + "140%20HLP%20guaita-llista-ajuda.html", font: FONT + "140%20guaita-llista.html",
+    { n: "guaitaLlista", estat: "beta", id: "guaitaLlista", cat: "gestio", fmt: "MD", repo: "guaitaApps", url: APPS + "140%20guaita-llista.html", ajuda: APPS + "140%20HLP%20guaita-llista-ajuda.html", font: FONT + "140%20guaita-llista.html",
       ca: "Recull els noms dels fitxers que hi arrossegues, també de carpetes senceres, i en genera una llista en Markdown.",
       en: "Collects the names of the files you drop, whole folders included, and generates a Markdown list." },
-    { n: "guaitaNoms", id: "guaitaNoms", cat: "gestio", fmt: "ISO 19650 · JSON", repo: "guaitaApps", url: APPS + "150%20guaita-noms.html", ajuda: APPS + "150%20HLP%20guaita-noms-ajuda.html", font: FONT + "150%20guaita-noms.html",
+    { n: "guaitaNoms", estat: "beta", id: "guaitaNoms", cat: "gestio", fmt: "ISO 19650 · JSON", repo: "guaitaApps", url: APPS + "150%20guaita-noms.html", ajuda: APPS + "150%20HLP%20guaita-noms-ajuda.html", font: FONT + "150%20guaita-noms.html",
       ca: "Valida els noms de fitxer camp a camp contra una convenció ISO 19650 o la teva pròpia.",
       en: "Validates file names field by field against an ISO 19650 convention or your own." },
-    { n: "Dossier COAC", id: "DossierCOAC", cat: "docs", fmt: "PDF", repo: "guaitaApps", url: APPS + "307%20guaita%20PDF%20dossier-coac%203.html", ajuda: APPS + "307%20HLP%20ajuda-dossier-coac%203.html", font: FONT + "307%20guaita%20PDF%20dossier-coac%203.html",
+    { n: "Dossier COAC", estat: "beta", id: "DossierCOAC", cat: "docs", fmt: "PDF", repo: "guaitaApps", url: APPS + "307%20guaita%20PDF%20dossier-coac%203.html", ajuda: APPS + "307%20HLP%20ajuda-dossier-coac%203.html", font: FONT + "307%20guaita%20PDF%20dossier-coac%203.html",
       ca: "Munta, ordena i exporta el dossier de documentació per a visat a partir de diversos PDF, amb portada i índex.",
       en: "Builds, orders and exports the documentation dossier for professional approval from several PDFs, with cover and index." },
-    { n: "PDF→DXF", id: "PDFaDXF", cat: "docs", fmt: "PDF · DXF", repo: "guaitaApps", url: APPS + "310%20Guaita%20PDF%20ConvDXF.html", ajuda: APPS + "310%20HLP%20Guaita%20PDF%20ConvDXF-ajuda.html", font: FONT + "310%20Guaita%20PDF%20ConvDXF.html",
+    { n: "PDF→DXF", estat: "beta", id: "PDFaDXF", cat: "docs", fmt: "PDF · DXF", repo: "guaitaApps", url: APPS + "310%20Guaita%20PDF%20ConvDXF.html", ajuda: APPS + "310%20HLP%20Guaita%20PDF%20ConvDXF-ajuda.html", font: FONT + "310%20Guaita%20PDF%20ConvDXF.html",
       ca: "Llegeix la geometria vectorial d'un PDF i la desa com a DXF editable, amb escala i unitats.",
       en: "Reads the vector geometry of a PDF and saves it as an editable DXF, with scale and units." },
-    { n: "PDF a markdown", id: "PDFaMarkdown", cat: "docs", fmt: "PDF · MD", repo: "guaitaApps", url: APPS + "320%20Guaita_pdf_a_markdown.html", ajuda: APPS + "320%20HLP%20convertidor_pdf_markdown-ajuda.html", font: FONT + "320%20Guaita_pdf_a_markdown.html",
+    { n: "PDF a markdown", estat: "beta", id: "PDFaMarkdown", cat: "docs", fmt: "PDF · MD", repo: "guaitaApps", url: APPS + "320%20Guaita_pdf_a_markdown.html", ajuda: APPS + "320%20HLP%20convertidor_pdf_markdown-ajuda.html", font: FONT + "320%20Guaita_pdf_a_markdown.html",
       ca: "Extreu el text d'un PDF, en dedueix l'estructura i el lliura com a Markdown editable.",
       en: "Extracts the text of a PDF, infers its structure and delivers it as editable Markdown." },
-    { n: "guaita .md", id: "guaita.md", cat: "docs", fmt: "MD", repo: "guaitaApps", url: APPS + "410%20Guaita_md_2.html", ajuda: APPS + "410%20HLP%20Guaita_md-ajuda.html", font: FONT + "410%20Guaita_md_2.html",
+    { n: "guaita .md", estat: "beta", id: "guaita.md", cat: "docs", fmt: "MD", repo: "guaitaApps", url: APPS + "410%20Guaita_md_2.html", ajuda: APPS + "410%20HLP%20Guaita_md-ajuda.html", font: FONT + "410%20Guaita_md_2.html",
       ca: "Visor de documents Markdown amb pestanyes, índex i codi font al costat.",
       en: "Markdown document viewer with tabs, outline and source code alongside." },
-    { n: "guaitaMindmap", id: "guaitaMindmap", cat: "docs", fmt: "JSON · DOCX", repo: "guaitaApps", url: APPS + "500%20Guaita_Mindmap%203.html", ajuda: APPS + "500%20HLP%20Guaita%20Mindmap-ajuda.html", font: FONT + "500%20Guaita_Mindmap%203.html",
+    { n: "guaitaMindmap", estat: "beta", id: "guaitaMindmap", cat: "docs", fmt: "JSON · DOCX", repo: "guaitaApps", url: APPS + "500%20Guaita_Mindmap%203.html", ajuda: APPS + "500%20HLP%20Guaita%20Mindmap-ajuda.html", font: FONT + "500%20Guaita_Mindmap%203.html",
       ca: "Editor de mapes mentals amb nodes, connexions, notes i pestanyes, exportable a imatge, vector, Word i FreeMind.",
       en: "Mind map editor with nodes, connections, notes and tabs, exportable to image, vector, Word and FreeMind." },
-    { n: "Zona Climàtica CTE", id: "ZonaClimatica", cat: "sost", fmt: "CTE DB-HE", repo: "guaitaApps", url: APPS + "zona_climatica_v4%20%282%29.html", ajuda: APPS + "HLP%20zona_climatica-ajuda.html", font: FONT + "zona_climatica_v4%20%282%29.html",
+    { n: "Zona Climàtica CTE", estat: "beta", id: "ZonaClimatica", cat: "sost", fmt: "CTE DB-HE", repo: "guaitaApps", url: APPS + "zona_climatica_v4%20%282%29.html", ajuda: APPS + "HLP%20zona_climatica-ajuda.html", font: FONT + "zona_climatica_v4%20%282%29.html",
       ca: "Zona climàtica, altitud i transmitàncies màximes per municipi, amb la zona del Decret 21/2006 a Catalunya.",
       en: "Climate zone, altitude and maximum transmittances by municipality under the Spanish building code (CTE)." },
-    { n: "VoltSim", id: "VoltSim", cat: "sost", fmt: "", repo: "guaitaApps", url: APPS + "voltsim_simulator%202.0.html", ajuda: APPS + "HLP%20voltsim_simulator-ajuda.html", font: FONT + "voltsim_simulator%202.0.html",
+    { n: "VoltSim", estat: "beta", id: "VoltSim", cat: "sost", fmt: "", repo: "guaitaApps", url: APPS + "voltsim_simulator%202.0.html", ajuda: APPS + "HLP%20voltsim_simulator-ajuda.html", font: FONT + "voltsim_simulator%202.0.html",
       ca: "Simulador del consum elèctric d'un habitatge en 24 hores: preu del mercat, plaques solars i cotxe elèctric.",
       en: "24-hour simulator of a home's electricity use: market price, solar panels and electric car." }
   ];
@@ -549,8 +570,11 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       enc_label: "Eines per al sector AEC",
       enc_f1: "Guaita Apps neix per aportar eines obertes al món AEC.",
       enc_f2: "Contacteu per a visors, convertidors, gestió documental ISO 19650 i automatització de processos de projecte i BIM a mida.",
-      escriu: "Escriu", src_label: "Codi font i llicència", nadal_chip: "Bon Nadal i bon any", priv_p: "Les estadístiques són agregades i públiques:", priv_l: "estadístiques de visites",
-      priv: "Estadístiques de visites: aquesta pàgina, quan es consulta a subi2.github.io, utilitza GoatCounter (servidors a la UE) per comptar visites i clics a «Obre» i «Codi». El comptador no usa galetes ni guarda la teva adreça IP; la pàgina només desa al teu navegador (localStorage) l'idioma que triïs. Només es mesuren visites, mai el contingut dels fitxers, que es processen al teu navegador. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.",
+      escriu: "Escriu", src_label: "Codi font i llicència", nadal_chip: "Bon Nadal i bon any",
+      nav_suport: "Suport", sup_label: "Suport", sup_title: "Ajuda a mantenir les eines",
+      sup_1: "Les eines són lliures i es poden fer servir sense pagar. Si et són útils a la feina o a l'aula, pots patrocinar l'eina que més t'interessi i ajudar que continuï avançant.",
+      sup_btn: "Vull patrocinar una eina", priv_p: "Les estadístiques són agregades i públiques:", priv_l: "estadístiques de visites",
+      priv: "Estadístiques de visites: aquesta pàgina, quan es consulta a subi2.github.io, utilitza GoatCounter (servidors a la UE) per comptar visites i clics als botons de les eines i de suport. El comptador no usa galetes ni guarda la teva adreça IP; la pàgina només desa al teu navegador (localStorage) l'idioma que triïs. Només es mesuren visites, mai el contingut dels fitxers, que es processen al teu navegador. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.",
       def: "f. · lloc elevat des d'on es vigila el territori",
       man_label: "Declaració d'intencions",
       man_title: "Mirar el projecte de prop, amb eines pròpies.",
@@ -568,8 +592,8 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       contrib_txt: "Vols contribuir? Si trobes un error, tens una idea o vols millorar una eina, obre una incidència al repositori corresponent o escriu-nos.",
       contrib_link: "Obre una incidència →",
       exp_note: "Són eines experimentals, amb finalitat educativa i de recerca. Algunes estan en català i anglès; les que són en altres idiomes es poden llegir amb la traducció del navegador.",
-      eines_note: "Les eines disponibles tenen el codi públic a GitHub. Les altres són properes i encara no tenen adreça pública.",
-      disponible: "Disponible", properament: "Properament", codi: "Codi", xarxa: "Carrega recursos externs",
+      eines_note: "Cada eina porta el seu estat. Pre-alpha: primeres proves, tot pot canviar. Alpha: en desenvolupament, amb funcions incompletes. Beta: funcional i en proves. Release candidate: a punt de publicar, pendent de la revisió final. Release: versió publicada.",
+      e_release: "Release", e_rc: "Release candidate", e_beta: "Beta", e_alpha: "Alpha", e_prealpha: "Pre-alpha", e_prep: "En preparació", properament: "Properament", codi: "Codi", xarxa: "Carrega recursos externs",
       grp_on: "Disponibles", grp_on_d: "Amb repositori públic a GitHub",
       grp_soon: "Properament", grp_soon_d: "Encara sense repositori públic",
       cerca_ph: "Cerca una eina o un format", buit: "Cap eina coincideix amb la cerca.",
@@ -598,8 +622,11 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       enc_label: "Tools for the AEC sector",
       enc_f1: "Guaita Apps exists to contribute open tools to the AEC world.",
       enc_f2: "Get in touch for custom viewers, converters, ISO 19650 document management, and project-process and BIM automation.",
-      escriu: "Write", src_label: "Source code and licence", nadal_chip: "Merry Christmas & Happy New Year", priv_p: "The statistics are aggregate and public:", priv_l: "visit statistics",
-      priv: "Visit statistics: when viewed at subi2.github.io, this page uses GoatCounter (EU servers) to count visits and clicks on “Open” and “Code”. The counter uses no cookies and does not keep your IP address; the page only stores in your browser (localStorage) the language you pick. Only visits are measured, never the content of files, which are processed in your browser. Controller: SBS BIM Consulting · guaitaapps@gmail.com.",
+      escriu: "Write", src_label: "Source code and licence", nadal_chip: "Merry Christmas & Happy New Year",
+      nav_suport: "Support", sup_label: "Support", sup_title: "Help keep the tools going",
+      sup_1: "The tools are free software and cost nothing to use. If they help you at work or in class, you can sponsor the tool that matters most to you and help it move forward.",
+      sup_btn: "I want to sponsor a tool", priv_p: "The statistics are aggregate and public:", priv_l: "visit statistics",
+      priv: "Visit statistics: when viewed at subi2.github.io, this page uses GoatCounter (EU servers) to count visits and clicks on the tool and support buttons. The counter uses no cookies and does not keep your IP address; the page only stores in your browser (localStorage) the language you pick. Only visits are measured, never the content of files, which are processed in your browser. Controller: SBS BIM Consulting · guaitaapps@gmail.com.",
       def: "n. · a high place from which the land is watched",
       man_label: "Statement of intent",
       man_title: "Look at the project up close, with tools of your own.",
@@ -617,8 +644,8 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       contrib_txt: "Want to contribute? If you find a bug, have an idea or want to improve a tool, open an issue in the relevant repository or write to us.",
       contrib_link: "Open an issue →",
       exp_note: "These are experimental tools for educational and research purposes. Some are in Catalan and English; tools in other languages can be read with your browser's translation.",
-      eines_note: "Available tools have their code public on GitHub. The others are coming soon and have no public address yet.",
-      disponible: "Available", properament: "Coming soon", codi: "Code", xarxa: "Loads external resources",
+      eines_note: "Each tool shows its status. Pre-alpha: first trials, anything may change. Alpha: under development, features incomplete. Beta: working and being tested. Release candidate: about to be published, pending final review. Release: published version.",
+      e_release: "Release", e_rc: "Release candidate", e_beta: "Beta", e_alpha: "Alpha", e_prealpha: "Pre-alpha", e_prep: "In preparation", properament: "Coming soon", codi: "Code", xarxa: "Loads external resources",
       grp_on: "Available now", grp_on_d: "With a public repository on GitHub",
       grp_soon: "Coming soon", grp_soon_d: "No public repository yet",
       cerca_ph: "Search for a tool or a format", buit: "No tool matches the search.",
@@ -770,7 +797,7 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
     return EINES.filter(function (e) {
       if (state.cat !== "all" && e.cat !== state.cat) return false;
       if (!q) return true;
-      return norm([e.n, e[state.lang], e.fmt, d["c_" + e.cat]].join(" ")).indexOf(q) !== -1;
+      return norm([e.n, e[state.lang], e.fmt, d["c_" + e.cat], d["e_" + e.estat] || ""].join(" ")).indexOf(q) !== -1;
     });
   }
 
@@ -790,7 +817,7 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
     } else { h.textContent = e.n; }
     ttl.appendChild(h);
     head.appendChild(ttl);
-    head.appendChild(el("span", "badge" + (e.repo ? " ok" : ""), e.repo ? d.disponible : d.properament));
+    head.appendChild(el("span", "badge" + (e.estat ? " e-" + e.estat : ""), e.estat ? d["e_" + e.estat] : d.properament));
     card.appendChild(head);
     card.appendChild(el("p", "", e[state.lang]));
     var meta = el("div", "meta");
@@ -808,8 +835,10 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
         var aj = el("a", "", d.ajuda);
         aj.href = e.ajuda; aj.setAttribute("data-gc", "ajuda/" + (e.id || e.repo)); aj.target = "_blank"; aj.rel = "noopener noreferrer"; acts.appendChild(aj);
       }
+      if (!e.buit) {
       var c = el("a", "", d.codi + " \u2197");
       c.href = e.font || REPOS + e.repo; c.setAttribute("data-gc", "codi/" + (e.id || e.repo)); c.target = "_blank"; c.rel = "noopener noreferrer"; acts.appendChild(c);
+      }
       card.appendChild(acts);
     }
     return card;
@@ -894,23 +923,41 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
     cp.onclick = function () { copia(a.correu, cp, $("enc-correu")); };
   }
 
+  /* Idioma: 1) ?lang=ca|en a l'adreça  2) el que s'ha triat amb el botó  3) català si és entre els idiomes del navegador; si no, anglès. */
+  var CLAU = "guaitaMon.idioma";
+  function idiomaInicial() {
+    var m = /[?&]lang=(ca|en)\b/i.exec(location.search), triat = null, vell = null, nav, i;
+    if (m) return m[1].toLowerCase();
+    try { triat = localStorage.getItem(CLAU); vell = localStorage.getItem("guaitaMon.lang"); } catch (e) { /* sense emmagatzematge */ }
+    if (triat === "ca" || triat === "en") return triat;
+    if (vell === "en") return "en"; /* fins a la v1.13N «ca» es desava sense haver-lo triat: no compta */
+    nav = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
+    for (i = 0; i < nav.length; i++) if (/^ca(-|$)/i.test(nav[i])) return "ca";
+    return "en";
+  }
+
   function setLang(l) {
     if (!T[l]) return;
     state.lang = l;
-    try { localStorage.setItem("guaitaMon.lang", l); } catch (e) { /* sense emmagatzematge */ }
     aplicaText(); renderXips(); renderEines(); renderContacte(); renderEncarrecs();
+  }
+
+  function triaLang(l) {
+    try { localStorage.setItem(CLAU, l); localStorage.removeItem("guaitaMon.lang"); } catch (e) { /* sense emmagatzematge */ }
+    if (/[?&]lang=/i.test(location.search)) {
+      try { history.replaceState(null, "", location.pathname + "?lang=" + l + location.hash); } catch (e) { /* còpia local */ }
+    }
+    setLang(l);
   }
 
   function init() {
     $("nom-autor").textContent = AUTOR.nom;
     dibuixaContorns();
     decoraNadal();
-    var saved = null;
-    try { saved = localStorage.getItem("guaitaMon.lang"); } catch (e) { saved = null; }
-    $("lang-ca").addEventListener("click", function () { setLang("ca"); });
-    $("lang-en").addEventListener("click", function () { setLang("en"); });
+    $("lang-ca").addEventListener("click", function () { triaLang("ca"); });
+    $("lang-en").addEventListener("click", function () { triaLang("en"); });
     $("cerca").addEventListener("input", function (ev) { state.q = ev.target.value; renderEines(); });
-    setLang(saved === "en" ? "en" : "ca");
+    setLang(idiomaInicial());
   }
 
   window.guaitaMon = {ICONES: ICONES, 
