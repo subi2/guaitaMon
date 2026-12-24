@@ -26,7 +26,7 @@
 
 ### Catàleg d'eines
 
-Al catàleg, les eines amb **repositori públic a GitHub** surten al capdamunt, amb la insígnia *Disponible*, un botó **Codi** (el repositori) i, si el repositori té `index.html`, un botó **Obre** (la pàgina publicada a `subi2.github.io/<repo>/`). La resta d'eines surten a *Properament*, sense enllaços.
+Al catàleg, les eines amb **repositori públic a GitHub** surten al capdamunt, amb la insígnia *Disponible*, un botó **Codi** (el repositori) i, si el repositori té `index.html`, un botó **Obre** (la pàgina publicada a `subi2.github.io/<repo>/`). Les eines que viuen a la carpeta `apps/` de [guaitaApps](https://github.com/subi2/guaitaApps) no tenen pàgina de presentació pròpia: **Obre** va directament a l'app i hi ha un botó **Ajuda** amb el seu manual. La resta d'eines surten a *Properament*, sense enllaços.
 
 Ara mateix, disponibles (cada eina té el seu repositori a `subi2/<nom>` amb un `index.html` publicat): guaitaPDF, guaitaFitxers, guaitaRVThistorial, guaitaRVTconveRTE, guaitaRVTkeyboardShortcuts, guaitaLlenc, guaitaCaptura, guaitaQuery, guaitaFedera, guaitaIFCparser, guaitaSKP, guaitaBIMup, guaitaPreus, guaitaCO2, guaitaGBxml, guaitaCDE, guaitaLaTeX, guaitaHTMLeditor, guaitaMDeditor, guaitaCorpus, guaitaHoraris i guaitaCalc. Tres d'elles (guaitaQuery, guaitaFedera i guaitaHTMLeditor) carreguen recursos externs o encara no tenen repositori confirmat; ho indiquen amb una nota a la targeta.
 
@@ -39,7 +39,7 @@ Per fer disponible una eina, cal afegir-hi `repo` (i `url`, si té pàgina publi
 
 ### Estadístiques de visites
 
-La pàgina pública (`subi2.github.io`) carrega l'script de [GoatCounter](https://www.goatcounter.com) (`gc.zgo.at`) per comptar visites i clics a **Obre** i **Codi** (esdeveniments `obre/<eina>` i `codi/<eina>`). El comptador no usa galetes; la pàgina només desa l'idioma triat (`localStorage`). És l'única crida externa de la pàgina (l'asterisc de la insígnia *sense CDN*): en una còpia local, o en un altre domini, l'script no es carrega i no s'envia res. Només es mesuren visites, mai el contingut dels fitxers. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.
+La pàgina pública (`subi2.github.io`) carrega l'script de [GoatCounter](https://www.goatcounter.com) (`gc.zgo.at`) per comptar visites i clics a **Obre**, **Ajuda** i **Codi** (esdeveniments `obre/<eina>`, `ajuda/<eina>` i `codi/<eina>`). El comptador no usa galetes; la pàgina només desa l'idioma triat (`localStorage`). És l'única crida externa de la pàgina (l'asterisc de la insígnia *sense CDN*): en una còpia local, o en un altre domini, l'script no es carrega i no s'envia res. Només es mesuren visites, mai el contingut dels fitxers. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.
 
 ### Llicència
 
@@ -66,7 +66,7 @@ guaitaapps@gmail.com · © 2026 SBS BiM Consulting, Jordi Subirós
 
 ### Tool catalogue
 
-In the catalogue, tools with a **public GitHub repository** are listed first, with an *Available* badge, a **Code** button (the repository) and, if the repository has an `index.html`, an **Open** button (the page published at `subi2.github.io/<repo>/`). The remaining tools are listed under *Coming soon*, without links.
+In the catalogue, tools with a **public GitHub repository** are listed first, with an *Available* badge, a **Code** button (the repository) and, if the repository has an `index.html`, an **Open** button (the page published at `subi2.github.io/<repo>/`). Tools living in the `apps/` folder of [guaitaApps](https://github.com/subi2/guaitaApps) have no presentation page of their own: **Open** goes straight to the app and a **Help** button opens its manual (in Catalan). The remaining tools are listed under *Coming soon*, without links.
 
 Currently available (each tool has its own repository `subi2/<name>` with a published `index.html`): guaitaPDF, guaitaFitxers, guaitaRVThistorial, guaitaRVTconveRTE, guaitaRVTkeyboardShortcuts, guaitaLlenc, guaitaCaptura, guaitaQuery, guaitaFedera, guaitaIFCparser, guaitaSKP, guaitaBIMup, guaitaPreus, guaitaCO2, guaitaGBxml, guaitaCDE, guaitaLaTeX, guaitaHTMLeditor, guaitaMDeditor, guaitaCorpus, guaitaHoraris and guaitaCalc. Three of them (guaitaQuery, guaitaFedera and guaitaHTMLeditor) load external resources or have no confirmed repository yet, and say so with a note on the card.
 
@@ -79,7 +79,7 @@ To make a tool available, add `repo` (and `url`, if it has a published page) to 
 
 ### Visit statistics
 
-The public page (`subi2.github.io`) loads the [GoatCounter](https://www.goatcounter.com) script (`gc.zgo.at`) to count visits and clicks on **Open** and **Code** (events `obre/<tool>` and `codi/<tool>`). The counter uses no cookies; the page only stores the chosen language (`localStorage`). It is the page's only external request (the asterisk on the *sense CDN* badge): in a local copy, or on another domain, the script is not loaded and nothing is sent. Only visits are measured, never the content of files. Controller: SBS BIM Consulting · guaitaapps@gmail.com.
+The public page (`subi2.github.io`) loads the [GoatCounter](https://www.goatcounter.com) script (`gc.zgo.at`) to count visits and clicks on **Open**, **Help** and **Code** (events `obre/<tool>`, `ajuda/<tool>` and `codi/<tool>`). The counter uses no cookies; the page only stores the chosen language (`localStorage`). It is the page's only external request (the asterisk on the *sense CDN* badge): in a local copy, or on another domain, the script is not loaded and nothing is sent. Only visits are measured, never the content of files. Controller: SBS BIM Consulting · guaitaapps@gmail.com.
 
 ### License
 

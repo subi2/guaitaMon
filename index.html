@@ -411,9 +411,9 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
   /* Ordre de les eines disponibles al capdamunt del catàleg. */
   var ICONES = {guaitaPDF: "pdf", guaitaApps: "apps", guaitaIFCparser: "ifc", guaitaSKP: "skp", guaitaPreus: "preus",
     guaitaLaTeX: "latex", guaitaFitxers: "fitxers", guaita19650: "19650", guaitaNoms: "noms", guaitaBCF: "bcf",
-    guaitaPDFaMarkdown: "pdfmd", "guaita.md": "md", guaitaHTMLeditor: "html"};
-  var ORDRE = ["guaitaPDF", "guaitaFitxers", "guaitaRVThistorial", "guaitaRVTconveRTE", "guaitaRVTkeyboardShortcuts", "guaitaLlenc", "guaitaCaptura", "guaitaQuery", "guaitaFedera", "guaitaNuvol", "guaitaIFCparser", "guaitaSKP", "guaitaBIMup", "guaitaBIMupEspai", "guaitaPreus", "guaitaCO2", "guaitaGBxml", "guaitaCDE", "guaitaLaTeX", "guaitaHTMLeditor", "guaitaMDeditor", "guaitaCSVedit", "guaitaCorpus", "guaitaHoraris", "guaitaCalc"];
-  var APPS = PAGES + "guaitaApps/apps/";
+    "PDF a markdown": "pdfmd", "guaita .md": "md", guaitaHTMLeditor: "html"};
+  var ORDRE = ["guaitaPDF", "PDF→DXF", "PDF a markdown", "Dossier COAC", "guaitaFitxers", "guaitaRVThistorial", "guaitaRVTconveRTE", "guaitaRVTkeyboardShortcuts", "guaita19650", "guaitaLlista", "guaitaNoms", "guaitaLlenc", "guaitaCaptura", "guaitaQuery", "guaitaFedera", "guaitaNuvol", "guaitaIFCparser", "IFC Classes", "guaitaBCF", "guaitaDXF", "guaitaDWFx", "guaitaSKP", "guaitaBIMup", "guaitaBIMupEspai", "guaitaPreus", "guaitaCO2", "guaitaGBxml", "guaitaCDE", "guaitaLaTeX", "guaitaHTMLeditor", "guaitaMDeditor", "guaita .md", "guaitaCSVedit", "guaitaCorpus", "guaitaMindmap", "guaitaHoraris", "guaitaCalc", "Zona Climàtica CTE", "VoltSim"];
+  var APPS = PAGES + "guaitaApps/apps/", FONT = REPOS + "guaitaApps/blob/main/apps/";
 
   var CATS = ["visors", "gestio", "docs", "model", "sost", "utils"];
 
@@ -477,7 +477,7 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
     { n: "guaitaLaTeX", cat: "docs", fmt: "LaTeX · BibTeX", repo: "guaitaLaTeX", url: PAGES + "guaitaLaTeX/",
       ca: "Editor i visor de LaTeX amb referències BibTeX i enllaç amb guaitaCorpus.",
       en: "LaTeX editor and viewer with BibTeX references and a link to guaitaCorpus." },
-    { n: "guaitaHTMLeditor", cat: "docs", fmt: "HTML", repo: "guaitaHTMLeditor", xarxa: true, url: PAGES + "guaitaHTMLeditor/",
+    { n: "guaitaHTMLeditor", cat: "docs", fmt: "HTML", id: "guaitaHTMLeditor", repo: "guaitaApps", url: APPS + "430%20GuaitaHTMLeditor_2.html", ajuda: APPS + "430%20HLP%20GuaitaHTMLeditor-ajuda.html", font: FONT + "430%20GuaitaHTMLeditor_2.html",
       ca: "Editor d'HTML amb pestanyes, ressaltat de sintaxi i accés a fitxers locals.",
       en: "HTML editor with tabs, syntax highlighting and local file access." },
     { n: "guaitaMDeditor", cat: "docs", fmt: "MD", repo: "guaitaMDeditor", url: PAGES + "guaitaMDeditor/",
@@ -494,7 +494,49 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       en: "Course timetable and teacher assignment using simulated annealing." },
     { n: "guaitaCalc", cat: "sost", fmt: "", repo: "guaitaCalc", url: PAGES + "guaitaCalc/",
       ca: "Calculadora per a mòbil i escriptori amb fórmules estructurals, urbanístiques i de CO₂.",
-      en: "Calculator for phone and desktop with structural, urban-planning and CO₂ formulas." }
+      en: "Calculator for phone and desktop with structural, urban-planning and CO₂ formulas." },
+    { n: "guaitaDXF", id: "guaitaDXF", cat: "visors", fmt: "DXF", repo: "guaitaApps", url: APPS + "220%20guaita-dxf.html", ajuda: APPS + "220%20HLP%20guaita-dxf-ajuda.html", font: FONT + "220%20guaita-dxf.html",
+      ca: "Visor de fitxers DXF en 2D i 3D: capes, blocs, mesures, talls de secció i notes.",
+      en: "DXF viewer in 2D and 3D: layers, blocks, measurements, section cuts and notes." },
+    { n: "guaitaDWFx", id: "guaitaDWFx", cat: "visors", fmt: "DWFx", repo: "guaitaApps", url: APPS + "210%20guaita-dwfx.html", ajuda: APPS + "210%20HLP%20guaita-dwfx-ajuda.html", font: FONT + "210%20guaita-dwfx.html",
+      ca: "Visor de documents DWFx amb capes, propietats, mesures i notes.",
+      en: "DWFx document viewer with layers, properties, measurements and notes." },
+    { n: "guaitaBCF", id: "guaitaBCF", cat: "visors", fmt: "BCF", repo: "guaitaApps", url: APPS + "270%20guaita-bcf.html", ajuda: APPS + "270%20HLP%20guaita-bcf-ajuda.html", font: FONT + "270%20guaita-bcf.html",
+      ca: "Visor de fitxers BCF: incidències de coordinació, comentaris i punts de vista d'un model BIM.",
+      en: "BCF file viewer: coordination issues, comments and viewpoints of a BIM model." },
+    { n: "IFC Classes", id: "IFCclasses", cat: "visors", fmt: "IFC · XLSX", repo: "guaitaApps", url: APPS + "240%20Guaita_IFC-Classes.html", ajuda: APPS + "240%20HLP%20Guaita%20IFC-Classes-ajuda.html", font: FONT + "240%20Guaita_IFC-Classes.html",
+      ca: "Carrega un export del model (Excel o IFC), n'agrupa els elements per categories i permet consultar-los amb filtres i unitats.",
+      en: "Loads a model export (Excel or IFC), groups its elements by category and lets you query them with filters and units." },
+    { n: "guaita19650", id: "guaita19650", cat: "gestio", fmt: "ISO 19650", repo: "guaitaApps", url: APPS + "135%20guaita-19650.html", ajuda: APPS + "135%20HLP%20guaita-19650-ajuda.html", font: FONT + "135%20guaita-19650.html",
+      ca: "Gestió d'informació ISO 19650: nomenclatura, MIDP/TIDP, BEP i estructura de carpetes del CDE.",
+      en: "ISO 19650 information management: naming, MIDP/TIDP, BEP and CDE folder structure." },
+    { n: "guaitaLlista", id: "guaitaLlista", cat: "gestio", fmt: "MD", repo: "guaitaApps", url: APPS + "140%20guaita-llista.html", ajuda: APPS + "140%20HLP%20guaita-llista-ajuda.html", font: FONT + "140%20guaita-llista.html",
+      ca: "Recull els noms dels fitxers que hi arrossegues, també de carpetes senceres, i en genera una llista en Markdown.",
+      en: "Collects the names of the files you drop, whole folders included, and generates a Markdown list." },
+    { n: "guaitaNoms", id: "guaitaNoms", cat: "gestio", fmt: "ISO 19650 · JSON", repo: "guaitaApps", url: APPS + "150%20guaita-noms.html", ajuda: APPS + "150%20HLP%20guaita-noms-ajuda.html", font: FONT + "150%20guaita-noms.html",
+      ca: "Valida els noms de fitxer camp a camp contra una convenció ISO 19650 o la teva pròpia.",
+      en: "Validates file names field by field against an ISO 19650 convention or your own." },
+    { n: "Dossier COAC", id: "DossierCOAC", cat: "docs", fmt: "PDF", repo: "guaitaApps", url: APPS + "307%20guaita%20PDF%20dossier-coac%203.html", ajuda: APPS + "307%20HLP%20ajuda-dossier-coac%203.html", font: FONT + "307%20guaita%20PDF%20dossier-coac%203.html",
+      ca: "Munta, ordena i exporta el dossier de documentació per a visat a partir de diversos PDF, amb portada i índex.",
+      en: "Builds, orders and exports the documentation dossier for professional approval from several PDFs, with cover and index." },
+    { n: "PDF→DXF", id: "PDFaDXF", cat: "docs", fmt: "PDF · DXF", repo: "guaitaApps", url: APPS + "310%20Guaita%20PDF%20ConvDXF.html", ajuda: APPS + "310%20HLP%20Guaita%20PDF%20ConvDXF-ajuda.html", font: FONT + "310%20Guaita%20PDF%20ConvDXF.html",
+      ca: "Llegeix la geometria vectorial d'un PDF i la desa com a DXF editable, amb escala i unitats.",
+      en: "Reads the vector geometry of a PDF and saves it as an editable DXF, with scale and units." },
+    { n: "PDF a markdown", id: "PDFaMarkdown", cat: "docs", fmt: "PDF · MD", repo: "guaitaApps", url: APPS + "320%20Guaita_pdf_a_markdown.html", ajuda: APPS + "320%20HLP%20convertidor_pdf_markdown-ajuda.html", font: FONT + "320%20Guaita_pdf_a_markdown.html",
+      ca: "Extreu el text d'un PDF, en dedueix l'estructura i el lliura com a Markdown editable.",
+      en: "Extracts the text of a PDF, infers its structure and delivers it as editable Markdown." },
+    { n: "guaita .md", id: "guaita.md", cat: "docs", fmt: "MD", repo: "guaitaApps", url: APPS + "410%20Guaita_md_2.html", ajuda: APPS + "410%20HLP%20Guaita_md-ajuda.html", font: FONT + "410%20Guaita_md_2.html",
+      ca: "Visor de documents Markdown amb pestanyes, índex i codi font al costat.",
+      en: "Markdown document viewer with tabs, outline and source code alongside." },
+    { n: "guaitaMindmap", id: "guaitaMindmap", cat: "docs", fmt: "JSON · DOCX", repo: "guaitaApps", url: APPS + "500%20Guaita_Mindmap%203.html", ajuda: APPS + "500%20HLP%20Guaita%20Mindmap-ajuda.html", font: FONT + "500%20Guaita_Mindmap%203.html",
+      ca: "Editor de mapes mentals amb nodes, connexions, notes i pestanyes, exportable a imatge, vector, Word i FreeMind.",
+      en: "Mind map editor with nodes, connections, notes and tabs, exportable to image, vector, Word and FreeMind." },
+    { n: "Zona Climàtica CTE", id: "ZonaClimatica", cat: "sost", fmt: "CTE DB-HE", repo: "guaitaApps", url: APPS + "zona_climatica_v4%20%282%29.html", ajuda: APPS + "HLP%20zona_climatica-ajuda.html", font: FONT + "zona_climatica_v4%20%282%29.html",
+      ca: "Zona climàtica, altitud i transmitàncies màximes per municipi, amb la zona del Decret 21/2006 a Catalunya.",
+      en: "Climate zone, altitude and maximum transmittances by municipality under the Spanish building code (CTE)." },
+    { n: "VoltSim", id: "VoltSim", cat: "sost", fmt: "", repo: "guaitaApps", url: APPS + "voltsim_simulator%202.0.html", ajuda: APPS + "HLP%20voltsim_simulator-ajuda.html", font: FONT + "voltsim_simulator%202.0.html",
+      ca: "Simulador del consum elèctric d'un habitatge en 24 hores: preu del mercat, plaques solars i cotxe elèctric.",
+      en: "24-hour simulator of a home's electricity use: market price, solar panels and electric car." }
   ];
 
   var T = {
@@ -531,7 +573,7 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       grp_on: "Disponibles", grp_on_d: "Amb repositori públic a GitHub",
       grp_soon: "Properament", grp_soon_d: "Encara sense repositori públic",
       cerca_ph: "Cerca una eina o un format", buit: "Cap eina coincideix amb la cerca.",
-      tot: "Totes", obre: "Obre",
+      tot: "Totes", obre: "Obre", ajuda: "Ajuda",
       c_visors: "Visors i federació", c_gestio: "Gestió, costos i ISO 19650", c_docs: "Documents i dades", c_model: "Modelatge i conversió", c_sost: "Sostenibilitat", c_mobil: "Mòbil", c_utils: "Docència i utilitats", c_suite: "Col·lecció de la suite",
       amb_label: "Àmbits", amb_title: "Què es fa amb Guaita",
       a1_t: "Desenvolupament", a1_d: "Eines autònomes per a arquitectura, BIM i documentació, escrites en JavaScript sense dependències.",
@@ -580,7 +622,7 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       grp_on: "Available now", grp_on_d: "With a public repository on GitHub",
       grp_soon: "Coming soon", grp_soon_d: "No public repository yet",
       cerca_ph: "Search for a tool or a format", buit: "No tool matches the search.",
-      tot: "All", obre: "Open",
+      tot: "All", obre: "Open", ajuda: "Help (CA)",
       c_visors: "Viewers and federation", c_gestio: "Management, costs and ISO 19650", c_docs: "Documents and data", c_model: "Modelling and conversion", c_sost: "Sustainability", c_mobil: "Mobile", c_utils: "Teaching and utilities", c_suite: "Suite collection",
       amb_label: "Scope", amb_title: "What Guaita is used for",
       a1_t: "Development", a1_d: "Standalone tools for architecture, BIM and documentation, written in dependency-free JavaScript.",
@@ -760,10 +802,14 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       var acts = el("div", "acts");
       if (e.url) {
         var o = el("a", "main", d.obre + " \u2192");
-        o.href = e.url; o.setAttribute("data-gc", "obre/" + e.repo); o.target = "_blank"; o.rel = "noopener noreferrer"; acts.appendChild(o);
+        o.href = e.url; o.setAttribute("data-gc", "obre/" + (e.id || e.repo)); o.target = "_blank"; o.rel = "noopener noreferrer"; acts.appendChild(o);
+      }
+      if (e.ajuda) {
+        var aj = el("a", "", d.ajuda);
+        aj.href = e.ajuda; aj.setAttribute("data-gc", "ajuda/" + (e.id || e.repo)); aj.target = "_blank"; aj.rel = "noopener noreferrer"; acts.appendChild(aj);
       }
       var c = el("a", "", d.codi + " \u2197");
-      c.href = REPOS + e.repo; c.setAttribute("data-gc", "codi/" + e.repo); c.target = "_blank"; c.rel = "noopener noreferrer"; acts.appendChild(c);
+      c.href = e.font || REPOS + e.repo; c.setAttribute("data-gc", "codi/" + (e.id || e.repo)); c.target = "_blank"; c.rel = "noopener noreferrer"; acts.appendChild(c);
       card.appendChild(acts);
     }
     return card;
