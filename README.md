@@ -2,7 +2,7 @@
 # guaitaMón
 
 <p align="center">
-<img src="https://img.shields.io/badge/versi%C3%B3-1.15N-C6FF00?style=for-the-badge&labelColor=0b0d07" alt="v1.15N">
+<img src="https://img.shields.io/badge/versi%C3%B3-1.16N-C6FF00?style=for-the-badge&labelColor=0b0d07" alt="v1.16N">
 <img src="https://img.shields.io/badge/llic%C3%A8ncia-AGPL--3.0--only-FF2ECC?style=for-the-badge&labelColor=0b0d07" alt="AGPL-3.0-only">
 <img src="https://img.shields.io/badge/offline-sense%20CDN*-00E5FF?style=for-the-badge&labelColor=0b0d07" alt="offline">
 </p>
@@ -39,13 +39,17 @@ Per fer disponible una eina, cal afegir-hi `repo` (i `url`, si té pàgina publi
 
 ### Estadístiques de visites
 
-La pàgina pública (`subi2.github.io`) carrega l'script de [GoatCounter](https://www.goatcounter.com) (`gc.zgo.at`) per comptar visites i clics a **Obre**, **Ajuda** i **Codi** (esdeveniments `obre/<eina>`, `ajuda/<eina>` i `codi/<eina>`) i a **Suport** (`patrocini/correu`). El comptador no usa galetes; la pàgina només desa l'idioma triat (`localStorage`). És l'única crida externa de la pàgina (l'asterisc de la insígnia *sense CDN*): en una còpia local, o en un altre domini, l'script no es carrega i no s'envia res. Només es mesuren visites, mai el contingut dels fitxers. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.
+La pàgina pública (`subi2.github.io`) carrega l'script de [GoatCounter](https://www.goatcounter.com) (`gc.zgo.at`) per comptar visites i clics a **Obre**, **Ajuda** i **Codi** (esdeveniments `obre/<eina>`, `ajuda/<eina>` i `codi/<eina>`) i a **Suport** (`patrocini/github` i `patrocini/correu`). El comptador no usa galetes; la pàgina només desa l'idioma triat (`localStorage`). És l'única crida externa de la pàgina (l'asterisc de la insígnia *sense CDN*): en una còpia local, o en un altre domini, l'script no es carrega i no s'envia res. Només es mesuren visites, mai el contingut dels fitxers. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.
 
 ### Llicència
 
 GNU Affero General Public License v3.0 only (`AGPL-3.0-only`). Vegeu [`LICENSE`](LICENSE).
 
 Guaita Apps es distribueix «tal com és», sense cap garantia. Les eines estan pensades desde la recerca i com a suport tècnic i educatiu; la verificació dels resultats i la responsabilitat derivada del seu ús recauen únicament sobre l'usuari final.
+
+### Suport
+
+Pots patrocinar les eines a [GitHub Sponsors](https://github.com/sponsors/subi2). Vegeu [`SPONSORS.md`](SPONSORS.md).
 
 ### Contacte
 
@@ -79,13 +83,17 @@ To make a tool available, add `repo` (and `url`, if it has a published page) to 
 
 ### Visit statistics
 
-The public page (`subi2.github.io`) loads the [GoatCounter](https://www.goatcounter.com) script (`gc.zgo.at`) to count visits and clicks on **Open**, **Help** and **Code** (events `obre/<tool>`, `ajuda/<tool>` and `codi/<tool>`) and on **Support** (`patrocini/correu`). The counter uses no cookies; the page only stores the chosen language (`localStorage`). It is the page's only external request (the asterisk on the *sense CDN* badge): in a local copy, or on another domain, the script is not loaded and nothing is sent. Only visits are measured, never the content of files. Controller: SBS BIM Consulting · guaitaapps@gmail.com.
+The public page (`subi2.github.io`) loads the [GoatCounter](https://www.goatcounter.com) script (`gc.zgo.at`) to count visits and clicks on **Open**, **Help** and **Code** (events `obre/<tool>`, `ajuda/<tool>` and `codi/<tool>`) and on **Support** (`patrocini/github` and `patrocini/correu`). The counter uses no cookies; the page only stores the chosen language (`localStorage`). It is the page's only external request (the asterisk on the *sense CDN* badge): in a local copy, or on another domain, the script is not loaded and nothing is sent. Only visits are measured, never the content of files. Controller: SBS BIM Consulting · guaitaapps@gmail.com.
 
 ### License
 
 GNU Affero General Public License v3.0 only (`AGPL-3.0-only`). See [`LICENSE`](LICENSE).
 
 Guaita Apps is distributed "as is", without any warranty. The tools are designed from research and as technical and educational support; verification of the results and responsibility for their use rest solely with the end user.
+
+### Support
+
+You can sponsor the tools on [GitHub Sponsors](https://github.com/sponsors/subi2). See [`SPONSORS.md`](SPONSORS.md).
 
 ### Contact
 

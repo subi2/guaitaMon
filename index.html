@@ -10,7 +10,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="generator" content="guaitaMón 1.15N">
+<meta name="generator" content="guaitaMón 1.16N">
 <meta name="description" content="Guaita Apps: suite d'eines lliures i autònomes per a arquitectura, BIM i documentació. Un fitxer per eina, al navegador i sense connexió.">
 <link rel="canonical" href="https://subi2.github.io/guaitaMon/">
 <meta property="og:type" content="website">
@@ -210,7 +210,10 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
 .enc-gh{font:400 .85rem/1.4 var(--mono)}
 
 /* peu */
-.sup-act{margin:1.4rem 0}
+.sup-card{border:1px solid var(--acc);padding:1.25rem 1.3rem;margin:1.4rem 0;display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.3rem;max-width:62ch}
+.sup-txt{flex:1 1 15rem;min-width:0}
+.sup-txt p{margin:0}
+.sup-txt .enc-nom{margin-bottom:.35rem}
 .foot{border-top:1px solid var(--line);background:var(--bg2)}
 .foot .wrap{padding-block:2rem 2.5rem;display:grid;gap:1rem}
 .foot .fb{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;font:400 .78rem/1.4 var(--mono);color:var(--mut);letter-spacing:.04em}
@@ -390,16 +393,23 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       <h2 data-i18n="sup_title">Ajuda a mantenir les eines</h2>
     </header>
     <div class="body">
-      <p data-i18n="sup_1">Les eines són lliures i es poden fer servir sense pagar. Si et són útils a la feina o a l'aula, pots patrocinar l'eina que més t'interessi i ajudar que continuï avançant.</p>
-      <p class="sup-act"><a class="btn main" href="mailto:guaitaapps@gmail.com?subject=Patrocini%20Guaita%20Apps%20%2F%20Sponsorship" data-gc="patrocini/correu" data-i18n="sup_btn">Vull patrocinar una eina</a></p>
-      <p class="note">guaitaapps@gmail.com</p>
+      <p data-i18n="sup_1">Les eines són lliures i es poden fer servir sense pagar. Si et són útils a la feina o a l'aula, pots patrocinar-les i ajudar que continuïn avançant.</p>
+      <div class="sup-card">
+        <span class="cells" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <div class="sup-txt">
+          <p class="enc-nom" data-i18n="sup_nom">Patrocina les Guaita Apps</p>
+          <p data-i18n="sup_2">Pots fer una aportació puntual o mensual amb el teu compte de GitHub.</p>
+        </div>
+        <a class="btn main" href="https://github.com/sponsors/subi2" target="_blank" rel="noopener noreferrer" data-gc="patrocini/github"><span aria-hidden="true">♥ </span><span data-i18n="sup_btn">Patrocina a GitHub</span></a>
+      </div>
+      <p class="note"><span data-i18n="sup_mail">Si ho vols fer des d'un despatx, una escola o una empresa, també pots escriure a</span> <a href="mailto:guaitaapps@gmail.com?subject=Patrocini%20Guaita%20Apps%20%2F%20Sponsorship" data-gc="patrocini/correu">guaitaapps@gmail.com</a></p>
     </div>
   </div>
 </section>
 
 <footer class="foot">
   <div class="wrap">
-    <div class="fb"><span class="cells"><span></span><span></span><span></span><span></span></span><b>GUAITA</b><span>SBS BIM Consulting 2026</span><span>© 2026 SBS BiM Consulting, Jordi Subirós</span><span>guaitaMón v1.15N</span></div>
+    <div class="fb"><span class="cells"><span></span><span></span><span></span><span></span></span><b>GUAITA</b><span>SBS BIM Consulting 2026</span><span>© 2026 SBS BiM Consulting, Jordi Subirós</span><span>guaitaMón v1.16N</span></div>
     <p class="legal" id="legal">Guaita Apps es distribueix «tal com és», sense cap garantia. Les eines estan pensades desde la recerca i com a suport tècnic i educatiu; la verificació dels resultats i la responsabilitat derivada del seu ús recauen únicament sobre l'usuari final.</p>
     <p class="priv"><span data-i18n="priv">Estadístiques de visites: aquesta pàgina, quan es consulta a subi2.github.io, utilitza GoatCounter (servidors a la UE) per comptar visites i clics als botons de les eines i de suport. El comptador no usa galetes ni guarda la teva adreça IP; la pàgina només desa al teu navegador (localStorage) l'idioma que triïs. Només es mesuren visites, mai el contingut dels fitxers, que es processen al teu navegador. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.</span> <span data-i18n="priv_p">Les estadístiques són agregades i públiques:</span> <a href="https://guaitaapps.goatcounter.com/" target="_blank" rel="noopener noreferrer" data-i18n="priv_l">estadístiques de visites</a>.</p>
     <p class="src"><span data-i18n="src_label">Codi font i llicència</span><a href="https://github.com/subi2/guaitaMon" target="_blank" rel="noopener noreferrer">github.com/subi2/guaitaMon</a><a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a><a href="https://guaitaapps.goatcounter.com/" target="_blank" rel="noopener noreferrer" data-i18n="priv_l">estadístiques de visites</a></p>
@@ -572,8 +582,10 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       enc_f2: "Contacteu per a visors, convertidors, gestió documental ISO 19650 i automatització de processos de projecte i BIM a mida.",
       escriu: "Escriu", src_label: "Codi font i llicència", nadal_chip: "Bon Nadal i bon any",
       nav_suport: "Suport", sup_label: "Suport", sup_title: "Ajuda a mantenir les eines",
-      sup_1: "Les eines són lliures i es poden fer servir sense pagar. Si et són útils a la feina o a l'aula, pots patrocinar l'eina que més t'interessi i ajudar que continuï avançant.",
-      sup_btn: "Vull patrocinar una eina", priv_p: "Les estadístiques són agregades i públiques:", priv_l: "estadístiques de visites",
+      sup_1: "Les eines són lliures i es poden fer servir sense pagar. Si et són útils a la feina o a l'aula, pots patrocinar-les i ajudar que continuïn avançant.",
+      sup_btn: "Patrocina a GitHub", sup_nom: "Patrocina les Guaita Apps",
+      sup_2: "Pots fer una aportació puntual o mensual amb el teu compte de GitHub.",
+      sup_mail: "Si ho vols fer des d'un despatx, una escola o una empresa, també pots escriure a", priv_p: "Les estadístiques són agregades i públiques:", priv_l: "estadístiques de visites",
       priv: "Estadístiques de visites: aquesta pàgina, quan es consulta a subi2.github.io, utilitza GoatCounter (servidors a la UE) per comptar visites i clics als botons de les eines i de suport. El comptador no usa galetes ni guarda la teva adreça IP; la pàgina només desa al teu navegador (localStorage) l'idioma que triïs. Només es mesuren visites, mai el contingut dels fitxers, que es processen al teu navegador. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.",
       def: "f. · lloc elevat des d'on es vigila el territori",
       man_label: "Declaració d'intencions",
@@ -624,8 +636,10 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
       enc_f2: "Get in touch for custom viewers, converters, ISO 19650 document management, and project-process and BIM automation.",
       escriu: "Write", src_label: "Source code and licence", nadal_chip: "Merry Christmas & Happy New Year",
       nav_suport: "Support", sup_label: "Support", sup_title: "Help keep the tools going",
-      sup_1: "The tools are free software and cost nothing to use. If they help you at work or in class, you can sponsor the tool that matters most to you and help it move forward.",
-      sup_btn: "I want to sponsor a tool", priv_p: "The statistics are aggregate and public:", priv_l: "visit statistics",
+      sup_1: "The tools are free software and cost nothing to use. If they help you at work or in class, you can sponsor them and help them move forward.",
+      sup_btn: "Sponsor on GitHub", sup_nom: "Sponsor Guaita Apps",
+      sup_2: "You can give once or every month with your GitHub account.",
+      sup_mail: "If you would like to sponsor on behalf of a practice, a school or a company, you can also write to", priv_p: "The statistics are aggregate and public:", priv_l: "visit statistics",
       priv: "Visit statistics: when viewed at subi2.github.io, this page uses GoatCounter (EU servers) to count visits and clicks on the tool and support buttons. The counter uses no cookies and does not keep your IP address; the page only stores in your browser (localStorage) the language you pick. Only visits are measured, never the content of files, which are processed in your browser. Controller: SBS BIM Consulting · guaitaapps@gmail.com.",
       def: "n. · a high place from which the land is watched",
       man_label: "Statement of intent",
