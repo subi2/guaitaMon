@@ -10,7 +10,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="generator" content="guaitaMón 1.13">
+<meta name="generator" content="guaitaMón 1.13N">
 <meta name="description" content="Guaita Apps: suite d'eines lliures i autònomes per a arquitectura, BIM i documentació. Un fitxer per eina, al navegador i sense connexió.">
 <link rel="canonical" href="https://subi2.github.io/guaitaMon/">
 <meta property="og:type" content="website">
@@ -379,7 +379,7 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
 
 <footer class="foot">
   <div class="wrap">
-    <div class="fb"><span class="cells"><span></span><span></span><span></span><span></span></span><b>GUAITA</b><span>SBS BIM Consulting 2026</span><span>© 2026 SBS BiM Consulting, Jordi Subirós</span><span>guaitaMón v1.13</span></div>
+    <div class="fb"><span class="cells"><span></span><span></span><span></span><span></span></span><b>GUAITA</b><span>SBS BIM Consulting 2026</span><span>© 2026 SBS BiM Consulting, Jordi Subirós</span><span>guaitaMón v1.13N</span></div>
     <p class="legal" id="legal">Guaita Apps es distribueix «tal com és», sense cap garantia. Les eines estan pensades desde la recerca i com a suport tècnic i educatiu; la verificació dels resultats i la responsabilitat derivada del seu ús recauen únicament sobre l'usuari final.</p>
     <p class="priv"><span data-i18n="priv">Estadístiques de visites: aquesta pàgina, quan es consulta a subi2.github.io, utilitza GoatCounter (servidors a la UE) per comptar visites i clics a «Obre» i «Codi». El comptador no usa galetes ni guarda la teva adreça IP; la pàgina només desa al teu navegador (localStorage) l'idioma que triïs. Només es mesuren visites, mai el contingut dels fitxers, que es processen al teu navegador. Responsable: SBS BIM Consulting · guaitaapps@gmail.com.</span> <span data-i18n="priv_p">Les estadístiques són agregades i públiques:</span> <a href="https://guaitaapps.goatcounter.com/" target="_blank" rel="noopener noreferrer" data-i18n="priv_l">estadístiques de visites</a>.</p>
     <p class="src"><span data-i18n="src_label">Codi font i llicència</span><a href="https://github.com/subi2/guaitaMon" target="_blank" rel="noopener noreferrer">github.com/subi2/guaitaMon</a><a href="https://www.gnu.org/licenses/agpl-3.0.html" target="_blank" rel="noopener noreferrer">AGPL-3.0-only</a><a href="https://guaitaapps.goatcounter.com/" target="_blank" rel="noopener noreferrer" data-i18n="priv_l">estadístiques de visites</a></p>
@@ -412,7 +412,7 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
   var ICONES = {guaitaPDF: "pdf", guaitaApps: "apps", guaitaIFCparser: "ifc", guaitaSKP: "skp", guaitaPreus: "preus",
     guaitaLaTeX: "latex", guaitaFitxers: "fitxers", guaita19650: "19650", guaitaNoms: "noms", guaitaBCF: "bcf",
     guaitaPDFaMarkdown: "pdfmd", "guaita.md": "md", guaitaHTMLeditor: "html"};
-  var ORDRE = ["guaitaPDF", "guaitaFitxers", "guaitaRVThistorial", "guaitaRVTconveRTE", "guaitaRVTkeyboardShortcuts", "guaitaLlenc", "guaitaCaptura", "guaitaQuery", "guaitaFedera", "guaitaNuvol", "guaitaIFCparser", "guaitaSKP", "guaitaBIMup", "guaitaPreus", "guaitaCO2", "guaitaGBxml", "guaitaCDE", "guaitaLaTeX", "guaitaHTMLeditor", "guaitaMDeditor", "guaitaCSVedit", "guaitaCorpus", "guaitaHoraris", "guaitaCalc"];
+  var ORDRE = ["guaitaPDF", "guaitaFitxers", "guaitaRVThistorial", "guaitaRVTconveRTE", "guaitaRVTkeyboardShortcuts", "guaitaLlenc", "guaitaCaptura", "guaitaQuery", "guaitaFedera", "guaitaNuvol", "guaitaIFCparser", "guaitaSKP", "guaitaBIMup", "guaitaBIMupEspai", "guaitaPreus", "guaitaCO2", "guaitaGBxml", "guaitaCDE", "guaitaLaTeX", "guaitaHTMLeditor", "guaitaMDeditor", "guaitaCSVedit", "guaitaCorpus", "guaitaHoraris", "guaitaCalc"];
   var APPS = PAGES + "guaitaApps/apps/";
 
   var CATS = ["visors", "gestio", "docs", "model", "sost", "utils"];
@@ -453,6 +453,9 @@ h2{font:600 clamp(1.5rem,3.4vw,2.2rem)/1.15 var(--sans);letter-spacing:-.02em;ma
     { n: "guaitaBIMup", cat: "model", fmt: "SKP · IFC · DXF", repo: "guaitaBIMup", url: PAGES + "guaitaBIMup/",
       ca: "Modelador 3D tipus SketchUp amb geometria BIM, JSON propi i exportació a IFC i DXF.",
       en: "SketchUp-style 3D modeller with BIM geometry, its own JSON format and IFC and DXF export." },
+    { n: "guaitaBIMupEspai", cat: "model", fmt: ".gbup.json", repo: "guaitaBIMupEspai", url: PAGES + "guaitaBIMupEspai/",
+      ca: "Modelador BIM conceptual derivat de guaitaBIMup, basat en el B-model (versió alfa).",
+      en: "Conceptual BIM modeller derived from guaitaBIMup, based on the B-model (alpha version)." },
     { n: "guaitaNuvol", cat: "visors", fmt: "E57", repo: "guaitaNuvol", url: PAGES + "guaitaNuvol/",
       ca: "Visor de núvols de punts E57: diversos escanejos alhora, llesca horitzontal, mesures entre punts i alineació.",
       en: "E57 point cloud viewer: several scans at once, horizontal slice, point-to-point measures and alignment." },
